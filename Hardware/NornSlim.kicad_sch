@@ -1436,6 +1436,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:1N4148"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N4148"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100V 0.15A standard switching diode, DO-35"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*DO?35*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1N4148_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1N4148_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -2740,16 +2927,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 143.51) (xy 226.06 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05d9eabf-5e0c-4a7c-ad6d-8fffade14d83")
-	)
-	(wire
-		(pts
 			(xy 200.66 90.17) (xy 198.12 90.17)
 		)
 		(stroke
@@ -2787,6 +2964,16 @@
 			(type default)
 		)
 		(uuid "08a5b6f0-18dc-4ca4-9328-489d8f3f9660")
+	)
+	(wire
+		(pts
+			(xy 223.52 143.51) (xy 220.98 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09784e93-068c-4b97-9cb7-3cbfe7a47af1")
 	)
 	(wire
 		(pts
@@ -2920,6 +3107,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 128.27) (xy 223.52 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "180ceb52-dfc3-409c-bf45-17b32ee3fb24")
+	)
+	(wire
+		(pts
 			(xy 254 90.17) (xy 251.46 90.17)
 		)
 		(stroke
@@ -2990,7 +3187,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 146.05) (xy 208.28 143.51)
+			(xy 193.04 146.05) (xy 193.04 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3150,6 +3347,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 133.35) (xy 220.98 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cc10b42-53b6-45d8-b05e-aa033aeec674")
+	)
+	(wire
+		(pts
 			(xy 53.34 97.79) (xy 88.9 97.79)
 		)
 		(stroke
@@ -3157,16 +3364,6 @@
 			(type default)
 		)
 		(uuid "3d22b197-4e40-4f4b-8c89-facefebfb1b5")
-	)
-	(wire
-		(pts
-			(xy 228.6 140.97) (xy 226.06 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d7c2223-7bd3-4604-97bb-ba115c7641cb")
 	)
 	(wire
 		(pts
@@ -3187,6 +3384,16 @@
 			(type default)
 		)
 		(uuid "416e3047-da3b-4561-9d93-048b99d1a8e2")
+	)
+	(wire
+		(pts
+			(xy 210.82 140.97) (xy 220.98 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41aaedc0-1db4-4935-989e-7bede9f0536d")
 	)
 	(wire
 		(pts
@@ -3230,7 +3437,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 138.43) (xy 210.82 138.43)
+			(xy 193.04 138.43) (xy 195.58 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3250,6 +3457,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 143.51) (xy 218.44 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8df058-8ede-43e3-9189-7eedfa678fc2")
+	)
+	(wire
+		(pts
 			(xy 185.42 90.17) (xy 187.96 90.17)
 		)
 		(stroke
@@ -3257,6 +3474,16 @@
 			(type default)
 		)
 		(uuid "4cbcc721-7b7b-49c9-870c-4a710ecf36a9")
+	)
+	(wire
+		(pts
+			(xy 223.52 133.35) (xy 220.98 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d171fa0-4dec-4b29-a98b-3ac6d001dcc1")
 	)
 	(wire
 		(pts
@@ -3277,6 +3504,16 @@
 			(type default)
 		)
 		(uuid "4df97f04-62d2-491d-b355-cb604eeea23c")
+	)
+	(wire
+		(pts
+			(xy 231.14 143.51) (xy 238.76 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e8e1bbd-3e3b-4832-bde9-d6c546d2be51")
 	)
 	(wire
 		(pts
@@ -3390,6 +3627,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 133.35) (xy 218.44 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f692e21-63e4-457a-832e-c455493c048c")
+	)
+	(wire
+		(pts
 			(xy 236.22 113.03) (xy 236.22 107.95)
 		)
 		(stroke
@@ -3480,16 +3727,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 92.71) (xy 139.7 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66a3ca17-7d81-4328-a40a-5a6e38a063f4")
-	)
-	(wire
-		(pts
 			(xy 254 59.69) (xy 271.78 59.69)
 		)
 		(stroke
@@ -3497,6 +3734,16 @@
 			(type default)
 		)
 		(uuid "67977cc2-1946-43c2-afda-0f376e11bcea")
+	)
+	(wire
+		(pts
+			(xy 231.14 148.59) (xy 238.76 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a619c58-629b-4fef-b9c4-45197cef9210")
 	)
 	(wire
 		(pts
@@ -3640,16 +3887,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 138.43) (xy 226.06 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bae2d73-ab41-4508-9511-cfbfda92d546")
-	)
-	(wire
-		(pts
 			(xy 182.88 95.25) (xy 200.66 95.25)
 		)
 		(stroke
@@ -3690,6 +3927,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 135.89) (xy 220.98 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f18818b-ca15-4f2c-8630-3f9ca32a834e")
+	)
+	(wire
+		(pts
 			(xy 182.88 54.61) (xy 180.34 54.61)
 		)
 		(stroke
@@ -3720,7 +3967,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 143.51) (xy 210.82 143.51)
+			(xy 193.04 143.51) (xy 195.58 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3827,6 +4074,16 @@
 			(type default)
 		)
 		(uuid "8ee2ed94-6a41-404e-9783-be1e93a36e50")
+	)
+	(wire
+		(pts
+			(xy 220.98 143.51) (xy 220.98 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93a77ff7-cdbc-47e6-ad74-a85c8f013ce2")
 	)
 	(wire
 		(pts
@@ -3950,6 +4207,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 148.59) (xy 223.52 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4032d39-902a-46be-936b-14f48b37715b")
+	)
+	(wire
+		(pts
 			(xy 271.78 107.95) (xy 269.24 107.95)
 		)
 		(stroke
@@ -4010,6 +4277,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 133.35) (xy 218.44 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac3e9733-664f-4535-ba82-fdfe72ce5c6b")
+	)
+	(wire
+		(pts
 			(xy 200.66 95.25) (xy 218.44 95.25)
 		)
 		(stroke
@@ -4037,6 +4314,16 @@
 			(type default)
 		)
 		(uuid "ade8af79-48b4-4b12-8723-f1754f8a44fa")
+	)
+	(wire
+		(pts
+			(xy 231.14 133.35) (xy 238.76 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeee1243-10b4-4363-8434-e6ac3c2a98e5")
 	)
 	(wire
 		(pts
@@ -4080,6 +4367,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 92.71) (xy 137.16 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb47649a-3dfc-4be0-a2ec-00fb34bdd6dc")
+	)
+	(wire
+		(pts
 			(xy 165.1 95.25) (xy 182.88 95.25)
 		)
 		(stroke
@@ -4100,6 +4397,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 138.43) (xy 238.76 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bec344e1-e727-426d-8ad3-e16b5961f672")
+	)
+	(wire
+		(pts
 			(xy 185.42 54.61) (xy 185.42 72.39)
 		)
 		(stroke
@@ -4107,6 +4414,16 @@
 			(type default)
 		)
 		(uuid "bfb9068c-b2d8-48e6-9115-29516633bfba")
+	)
+	(wire
+		(pts
+			(xy 210.82 143.51) (xy 218.44 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfce4e2d-4968-44c2-9aeb-aa8e446ea0e5")
 	)
 	(wire
 		(pts
@@ -4430,6 +4747,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 128.27) (xy 238.76 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9d47b49-2624-438d-8b7b-55cd9ab0483e")
+	)
+	(wire
+		(pts
 			(xy 185.42 90.17) (xy 185.42 107.95)
 		)
 		(stroke
@@ -4437,16 +4764,6 @@
 			(type default)
 		)
 		(uuid "ead0257b-11ba-45b7-b058-ff8586d7dc49")
-	)
-	(wire
-		(pts
-			(xy 228.6 133.35) (xy 226.06 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed79a852-4919-4e9f-b6a2-ed5383b12cd6")
 	)
 	(wire
 		(pts
@@ -4510,16 +4827,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 135.89) (xy 226.06 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4daa551-f995-4281-86f9-a8342b52c71c")
-	)
-	(wire
-		(pts
 			(xy 50.8 97.79) (xy 53.34 97.79)
 		)
 		(stroke
@@ -4558,6 +4865,16 @@
 		)
 		(uuid "fee7b07c-eba4-4162-b9ef-79c7c6d74e99")
 	)
+	(wire
+		(pts
+			(xy 210.82 138.43) (xy 223.52 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff9c237c-394c-4775-86cf-a4fdbed616f1")
+	)
 	(label "COL4"
 		(at 86.36 95.25 180)
 		(effects
@@ -4567,6 +4884,26 @@
 			(justify right bottom)
 		)
 		(uuid "1fec1bca-8751-424c-9ab3-ccb89ec7b686")
+	)
+	(label "COL1"
+		(at 238.76 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2714ab2b-eba7-4780-8484-d7fa674fbe03")
+	)
+	(label "COL3"
+		(at 238.76 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "31ed6676-4e93-4535-8824-e3bfd9922725")
 	)
 	(label "SCL"
 		(at 86.36 100.33 180)
@@ -4597,6 +4934,16 @@
 			(justify right bottom)
 		)
 		(uuid "395b67dd-ec7e-46ac-bd3b-5b2ec48e1165")
+	)
+	(label "5W5"
+		(at 212.1471 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40559599-3388-43cf-8003-7e8f6ad49e21")
 	)
 	(label "ROW1"
 		(at 165.1 59.69 180)
@@ -4658,8 +5005,18 @@
 		)
 		(uuid "666f7a0e-55f1-49a5-8fc2-bb32d819a80a")
 	)
+	(label "5W3"
+		(at 212.09 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67f4f7c5-4bcd-43f7-a689-66b2e178a5f9")
+	)
 	(label "ROW5"
-		(at 208.28 138.43 180)
+		(at 193.04 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4667,26 +5024,6 @@
 			(justify right bottom)
 		)
 		(uuid "6bedf3e5-9188-4330-80f9-392275aa4101")
-	)
-	(label "COL2"
-		(at 228.6 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6f86cc9e-c3eb-47b0-b165-3c185a5619e8")
-	)
-	(label "COL3"
-		(at 228.6 138.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7518933e-8872-4305-bc77-d8a80ba775e5")
 	)
 	(label "ROW4"
 		(at 139.7 107.95 0)
@@ -4698,15 +5035,25 @@
 		)
 		(uuid "7600fa9e-7f92-4877-8cb8-47770e95bb79")
 	)
-	(label "COL5"
-		(at 228.6 143.51 0)
+	(label "5W2"
+		(at 212.09 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "7a3bd0e7-d7eb-4ed7-9d46-331c74c74e49")
+		(uuid "7b37a06e-f63d-4237-ac44-8ab6ebbe73bf")
+	)
+	(label "COL4"
+		(at 238.76 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "896c922b-b252-4c3a-a4af-972b8741724e")
 	)
 	(label "COL1"
 		(at 86.36 87.63 180)
@@ -4717,6 +5064,16 @@
 			(justify right bottom)
 		)
 		(uuid "9438bdb2-a149-4f55-80d9-fc8aa6bc924d")
+	)
+	(label "5W4"
+		(at 212.0308 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "951b2798-3202-4575-a374-dcde2d242396")
 	)
 	(label "COL3"
 		(at 203.2 44.45 90)
@@ -4738,8 +5095,18 @@
 		)
 		(uuid "9de9d0f5-9994-4342-97df-2ae6bbfe7063")
 	)
+	(label "COL5"
+		(at 238.76 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a39ffce8-78a8-446d-9db4-b31cf03e94ef")
+	)
 	(label "ROW3"
-		(at 139.626 92.71 0)
+		(at 139.7 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4788,6 +5155,16 @@
 		)
 		(uuid "b0f89786-5d68-409d-a942-aa710c2c2f69")
 	)
+	(label "5W1"
+		(at 212.09 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3652296-9511-4d1e-a33e-e78a75e3fbbe")
+	)
 	(label "SDA"
 		(at 86.36 97.79 180)
 		(effects
@@ -4798,25 +5175,15 @@
 		)
 		(uuid "bbf2030a-71a6-4af4-ba71-fba26ab21021")
 	)
-	(label "COL1"
-		(at 228.6 133.35 0)
+	(label "COL2"
+		(at 238.76 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c3e63317-c9bf-4614-8e37-659277bc022f")
-	)
-	(label "COL4"
-		(at 228.6 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c429521a-7501-49a4-9726-9cf4df20c9b2")
+		(uuid "bea65833-76d3-43ea-a53f-63230a50eea6")
 	)
 	(label "COL4"
 		(at 220.98 44.45 90)
@@ -5276,7 +5643,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SP5T_NR01105")
-		(at 218.44 138.43 0)
+		(at 203.2 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5287,7 +5654,7 @@
 		(fields_autoplaced yes)
 		(uuid "33587a17-6262-49e3-9575-00a3713eba42")
 		(property "Reference" "SW2"
-			(at 218.44 127 0)
+			(at 203.2 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5297,7 +5664,7 @@
 			)
 		)
 		(property "Value" "SKRHAB"
-			(at 218.44 129.54 0)
+			(at 203.2 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5307,7 +5674,7 @@
 			)
 		)
 		(property "Footprint" "Custom_Parts:SKRHAB_REVERSIBLE"
-			(at 218.44 148.59 0)
+			(at 203.2 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5318,7 +5685,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 151.13 0)
+			(at 203.2 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5329,7 +5696,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 138.43 0)
+			(at 203.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5401,7 +5768,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Custom_Parts:MSK12C02"
+		(property "Footprint" "Custom_Parts:MSK12C02_REVERSIBLE"
 			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5792,6 +6159,107 @@
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 227.33 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56553b3b-f9bb-49ee-bdec-c57142fa2786")
+		(property "Reference" "D2"
+			(at 230.632 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 233.172 139.954 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:D_DO-35_P6.0mm_REVERSIBLE"
+			(at 227.33 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 227.33 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 227.33 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 227.33 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 227.33 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2e848da-69eb-445c-92cf-506694ce5931")
+		)
+		(pin "2"
+			(uuid "74b4ccc7-1ba3-486c-ae7b-5512dd138a43")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -6307,7 +6775,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Custom_Parts:STEMMA_QT"
+		(property "Footprint" "Custom_Parts:STEMMA_QT_REVERSIBLE"
 			(at 38.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7435,7 +7903,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 208.28 146.05 0)
+		(at 193.04 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7446,7 +7914,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3fb743c-5d67-4a00-b3a5-f0b40382b2fb")
 		(property "Reference" "#PWR07"
-			(at 208.28 152.4 0)
+			(at 193.04 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7457,7 +7925,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 151.13 0)
+			(at 193.04 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7467,7 +7935,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 146.05 0)
+			(at 193.04 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7478,7 +7946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 146.05 0)
+			(at 193.04 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7489,7 +7957,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 146.05 0)
+			(at 193.04 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7911,6 +8379,208 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 227.33 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce1e376e-086a-4601-a328-b8054f66da20")
+		(property "Reference" "D5"
+			(at 230.632 142.494 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 233.172 145.034 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:D_DO-35_P6.0mm_REVERSIBLE"
+			(at 227.33 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 227.33 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 227.33 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 227.33 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 227.33 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a24307e-6a6c-4a24-8023-bfa2c3b072eb")
+		)
+		(pin "2"
+			(uuid "9606e46a-fcbd-4a73-afc6-5a6d2eb1149b")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 227.33 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ceab669c-8c55-4c07-8c7b-96bf9e2faea8")
+		(property "Reference" "D3"
+			(at 230.632 132.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 233.172 134.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:D_DO-35_P6.0mm_REVERSIBLE"
+			(at 227.33 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 227.33 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 227.33 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 227.33 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 227.33 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c7fb49c-bc04-4811-90fb-e2999d7a3b1a")
+		)
+		(pin "2"
+			(uuid "712f69e1-51f6-4b9e-ba2d-63affff1bf18")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 264.16 72.39 0)
 		(unit 1)
@@ -7991,6 +8661,107 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148")
+		(at 227.33 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5ff4e70-b9a2-44af-a288-08c3e5bceaeb")
+		(property "Reference" "D6"
+			(at 230.632 147.574 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 233.172 150.114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:D_DO-35_P6.0mm_REVERSIBLE"
+			(at 227.33 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 227.33 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 227.33 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 227.33 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 227.33 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d7d40a8-758c-4a37-86de-9729894177c5")
+		)
+		(pin "2"
+			(uuid "b7f588d9-2334-4cfd-8334-7c63a12099cf")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 193.04 54.61 0)
 		(unit 1)
@@ -8065,6 +8836,107 @@
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
 					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148")
+		(at 227.33 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8c741b6-07cb-4a8a-a3c1-0b009e25a42a")
+		(property "Reference" "D4"
+			(at 230.632 127.254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148"
+			(at 233.172 129.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:D_DO-35_P6.0mm_REVERSIBLE"
+			(at 227.33 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+			(at 227.33 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, DO-35"
+			(at 227.33 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 227.33 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 227.33 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c3812df-6741-4713-b7cd-44e6b43baaf0")
+		)
+		(pin "2"
+			(uuid "88030659-bc3f-4fdb-8a45-439b6b3ad6af")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -8183,7 +9055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Custom_Parts:XIAO-NRF52840-SMD"
+		(property "Footprint" "Custom_Parts:XIAO-NRF52840-SMD-REVERSIBLE"
 			(at 113.03 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8805,7 +9677,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Custom_Parts:JTAG_SWD_1X05_1.27MM_COMBO"
+		(property "Footprint" "Custom_Parts:JTAG_SWD_1X05_1.27MM_REVERSIBLE"
 			(at 66.04 138.43 0)
 			(hide yes)
 			(show_name no)

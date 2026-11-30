@@ -514,35 +514,35 @@
       },
       {
         "name": "DATA",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(0, 132, 0)",
         "priority": 2,
         "schematic_color": "rgb(0, 132, 0)",
         "tuning_profile": ""
       },
       {
         "name": "DEBUG",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(194, 0, 194)",
         "priority": 0,
         "schematic_color": "rgb(194, 0, 194)",
         "tuning_profile": ""
       },
       {
         "name": "MATRIX",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(221, 133, 0)",
         "priority": 1,
         "schematic_color": "rgb(221, 133, 0)",
         "tuning_profile": ""
       },
       {
         "name": "PWR",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(194, 0, 0)",
         "priority": 4,
         "schematic_color": "rgb(194, 0, 0)",
         "tuning_profile": ""
       },
       {
         "name": "PWRGND",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(132, 132, 132)",
         "priority": 3,
         "schematic_color": "rgb(132, 132, 132)",
         "tuning_profile": ""
@@ -593,6 +593,10 @@
       {
         "netclass": "MATRIX",
         "pattern": "/COL*"
+      },
+      {
+        "netclass": "MATRIX",
+        "pattern": "/5W*"
       }
     ]
   },
@@ -779,7 +783,7 @@
         "uuid": "9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
       }
     ],
-    "used_designators": "U1-2,#PWR1-12,BT1,SW1-27,R1-4,#FLG1-3,J1-2",
+    "used_designators": "U1-2,D1-6,#PWR1-12,BT1,SW1-27,R1-4,#FLG1-3,J1-2",
     "variants": []
   },
   "sheets": [
