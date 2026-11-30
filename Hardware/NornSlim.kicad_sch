@@ -3,9 +3,9 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f")
-	(paper "A3")
+	(paper "A4")
 	(title_block
-		(title "NORN FOLD")
+		(title "NORN SLIM")
 		(date "2026-11-27")
 		(rev "1.0")
 		(company "DavidMolTor")
@@ -411,43 +411,34 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Custom_Parts:SW_Push_MP"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
+		(symbol "Custom_Parts:STEMMA_QT"
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 5.08 0)
+			(property "Reference" "J"
+				(at 2.54 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "SW_Push_MP"
-				(at 1.27 2.794 0)
+			(property "Value" "STEMMA_QT"
+				(at 5.08 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
+			(property "Footprint" "Custom_Parts:STEMMA_QT"
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -458,7 +449,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 5.08 0)
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -468,7 +459,7 @@
 					)
 				)
 			)
-			(property "Description" "Push button switch, generic, two pins"
+			(property "Description" "STEMMA QT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -479,7 +470,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(property "ki_keywords" "STEMMA QT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -490,57 +481,35 @@
 					)
 				)
 			)
-			(symbol "SW_Push_MP_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
+			(property "ki_fp_filters" "*TC2030*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "STEMMA_QT_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
 					(stroke
 						(width 0)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
+			)
+			(symbol "STEMMA_QT_1_0"
+				(pin power_in line
+					(at -2.54 -7.62 90)
 					(length 2.54)
-					(name "1"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -555,10 +524,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 5.08 0 180)
+				(pin power_in line
+					(at -2.54 7.62 270)
 					(length 2.54)
-					(name "2"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -573,32 +542,46 @@
 						)
 					)
 				)
-			)
-			(symbol "SW_Push_MP_1_1"
-				(polyline
-					(pts
-						(xy -1.016 -1.27) (xy 1.016 -1.27)
+				(pin bidirectional line
+					(at 7.62 1.27 180)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
-				(text "Mounting"
-					(at 0 -0.889 0)
-					(effects
-						(font
-							(size 0.381 0.381)
+				(pin input line
+					(at 7.62 -1.27 180)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
 						)
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.27)
-					(name "MountPin"
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1313,6 +1296,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -1467,6 +1590,432 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_SP5T_NR01105"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SP5T_NR01105"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Button_Switch_THT:SW_NKK_NR01"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.nkkswitches.com/pdf/NR01%20Rotaries.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "NKK Switches NR01 Series rotary SP5T switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NR01 SP5T Switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW?NKK?NR01*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SP5T_NR01105_0_1"
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -3.175 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 0) (xy 0.635 4.445)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.9526 2.2225)
+					(mid 0.154 0.449)
+					(end -0.3176 -1.5875)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3176 -1.5875) (xy -0.3176 -0.6985)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3176 -1.5875) (xy -0.3176 -1.5875)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3176 -1.5875) (xy 0.4444 -1.0795)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.635 4.445)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.635 -4.445)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.175 0)
+					(radius 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 2.54 5.08) (xy 2.54 4.445) (xy 1.27 4.445)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 3.175 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -5.08) (xy 2.54 -5.08) (xy 2.54 -4.445) (xy 1.27 -4.445)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SP5T_NR01105_1_1"
+				(polyline
+					(pts
+						(xy -5.08 6.35) (xy 5.08 6.35) (xy 5.08 -6.35) (xy -5.08 -6.35) (xy -5.08 6.35) (xy -5.08 6.35)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "Common"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1848,30 +2397,320 @@
 		)
 	)
 	(junction
-		(at 101.6 53.34)
+		(at 107.95 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5518a1b7-5596-411d-910a-e821cbd90b2e")
+		(uuid "072fe5b4-8cb5-45de-86e4-ac500861040e")
 	)
 	(junction
-		(at 106.68 116.84)
+		(at 218.44 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1008a558-3d68-4802-9dfd-c8176a31b38d")
+	)
+	(junction
+		(at 203.2 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a028c99-0a2a-474b-bb4b-4781029f9ca8")
+	)
+	(junction
+		(at 256.54 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "244772a0-ea35-4421-bf68-7e75406b06b4")
+	)
+	(junction
+		(at 236.22 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "251a44c6-83e5-437a-9132-c425630b3dae")
+	)
+	(junction
+		(at 68.58 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d2d2ad7-581e-47df-8cd1-a6660c423adb")
+	)
+	(junction
+		(at 185.42 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "350f10b4-982e-44e9-abe6-557092f9dba2")
+	)
+	(junction
+		(at 220.98 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "379e6777-3fbf-4654-911e-f6b296b3d3cb")
+	)
+	(junction
+		(at 220.98 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a0f21d1-c642-401f-8a1d-9c3e1507f0f4")
+	)
+	(junction
+		(at 218.44 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c3d7408-5b6b-4e40-a660-c5a184b3a7f8")
+	)
+	(junction
+		(at 52.07 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47b6702a-9b6f-4e66-8899-201ccd6c653d")
+	)
+	(junction
+		(at 218.44 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47d20032-4e19-40cd-8067-7870887cb672")
+	)
+	(junction
+		(at 182.88 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f874c40-d8be-4eda-86cc-ab0a45f73241")
+	)
+	(junction
+		(at 69.85 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50caf1ab-f5eb-4b41-bbc3-d9d1873ae8bd")
+	)
+	(junction
+		(at 203.2 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57f103cb-a6ab-4d4a-848c-9cfd73f652b4")
+	)
+	(junction
+		(at 254 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5fddd0b6-e37f-4498-af60-a52bf21000fa")
+	)
+	(junction
+		(at 182.88 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60843bda-abf6-48ce-aa59-7ae708508a65")
+	)
+	(junction
+		(at 220.98 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62e0c2d1-fa20-45ed-9ce7-b3d11f29a977")
+	)
+	(junction
+		(at 50.8 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63f7ecee-98bf-456b-b785-46f17d5509e1")
+	)
+	(junction
+		(at 200.66 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "674f3802-31c1-463c-87fb-a56cc18fe800")
+	)
+	(junction
+		(at 182.88 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "676197d3-828b-4c65-acb2-55053e2a0f35")
+	)
+	(junction
+		(at 238.76 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6af2e227-2d03-4eba-b92c-6b398f49e817")
+	)
+	(junction
+		(at 203.2 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bc3cc38-87ff-4045-b921-ffffc6d0da42")
+	)
+	(junction
+		(at 254 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "716f1134-b69d-4226-b55f-5e967f3e0c94")
+	)
+	(junction
+		(at 254 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "763b188b-0e94-46cc-abf4-b74019949b45")
+	)
+	(junction
+		(at 256.54 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bd78399-51b0-42c7-918d-99b917202d1f")
+	)
+	(junction
+		(at 236.22 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e9f5c38-ce49-44f4-ab37-f9cb053954b3")
+	)
+	(junction
+		(at 236.22 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8408b5c0-62f9-4c74-9634-e6be7c56cdd9")
+	)
+	(junction
+		(at 238.76 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84bebfd8-7b88-4eb8-ba62-85d14315a04b")
+	)
+	(junction
+		(at 182.88 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8886dbab-19d1-46f6-b97c-f5b7e749d3b6")
+	)
+	(junction
+		(at 185.42 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "889d8da4-1fdf-4480-9551-3ba770b958c7")
+	)
+	(junction
+		(at 71.12 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cbe60e0-c27a-4190-8534-8fc54e01f0ac")
+	)
+	(junction
+		(at 113.03 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a542f04d-483f-4bc4-a015-c6a5e012d5b6")
 	)
 	(junction
-		(at 111.76 53.34)
+		(at 238.76 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5a4fb7e-47e2-4d03-8282-e2ab092bf6bb")
+	)
+	(junction
+		(at 200.66 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9fe1c93-d761-4a9e-8498-5fb6b8016552")
+	)
+	(junction
+		(at 167.64 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b94f8a81-da50-4ade-8e89-c0fb257cd58f")
+	)
+	(junction
+		(at 82.55 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf245660-8933-4b03-bc7a-c6ac756a9188")
+	)
+	(junction
+		(at 185.42 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c277eaad-b7de-4148-aadf-a6519569e776")
+	)
+	(junction
+		(at 256.54 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c300454a-d211-4957-b9d5-38ad95fa2750")
+	)
+	(junction
+		(at 200.66 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c71acdeb-b4b3-4dfe-aed8-ff463c0ee170")
+	)
+	(junction
+		(at 53.34 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0aeaee6-fdd2-4648-80f5-9aecd554666b")
+	)
+	(junction
+		(at 236.22 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3154f14-9677-4ea0-b306-bcd485d16fb3")
+	)
+	(junction
+		(at 167.64 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d428de63-7e52-40b5-a729-fd4a323d5748")
+	)
+	(junction
+		(at 218.44 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d874e7c6-d5cd-4586-af54-28da6aed650e")
+	)
+	(junction
+		(at 118.11 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de619301-09f7-48d4-b56e-0d6bb4bf4f50")
 	)
+	(junction
+		(at 200.66 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dfe53c29-7808-4137-b156-0828e97e3c07")
+	)
+	(junction
+		(at 35.56 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0bf03fa-f2de-4769-a452-a0e823fcdfb6")
+	)
+	(junction
+		(at 254 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4e406b8-d250-489e-b0ff-8578643cd1e6")
+	)
+	(junction
+		(at 167.64 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed577d51-a56f-449e-b311-07c00d8630a6")
+	)
 	(no_connect
-		(at 64.77 48.26)
+		(at 97.79 54.61)
 		(uuid "6eae56b4-62fd-4410-bae8-57c124760593")
+	)
+	(no_connect
+		(at 113.03 80.01)
+		(uuid "fd367a43-6646-4c8c-af91-0998e3d98e9e")
 	)
 	(wire
 		(pts
-			(xy 59.69 57.15) (xy 59.69 63.5)
+			(xy 256.54 72.39) (xy 259.08 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00b2a203-e23a-4b9a-99f2-6761f8c32b90")
+	)
+	(wire
+		(pts
+			(xy 92.71 63.5) (xy 92.71 72.39)
 		)
 		(stroke
 			(width 0)
@@ -1881,7 +2720,77 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 53.34) (xy 111.76 58.42)
+			(xy 165.1 113.03) (xy 182.88 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04b0f36c-6ae7-47aa-9ad6-2e5389c3ad13")
+	)
+	(wire
+		(pts
+			(xy 218.44 90.17) (xy 215.9 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04cc242c-c08b-40d5-beaa-7c0b11356e55")
+	)
+	(wire
+		(pts
+			(xy 228.6 143.51) (xy 226.06 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05d9eabf-5e0c-4a7c-ad6d-8fffade14d83")
+	)
+	(wire
+		(pts
+			(xy 200.66 90.17) (xy 198.12 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07229540-598f-44be-aa0b-0d703a42779b")
+	)
+	(wire
+		(pts
+			(xy 271.78 72.39) (xy 269.24 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07a31b59-d3ff-4d56-9946-d351aae8fa36")
+	)
+	(wire
+		(pts
+			(xy 205.74 107.95) (xy 203.2 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07be79ab-7847-49c0-90c1-68e0cf4a0c72")
+	)
+	(wire
+		(pts
+			(xy 203.2 90.17) (xy 203.2 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08a5b6f0-18dc-4ca4-9328-489d8f3f9660")
+	)
+	(wire
+		(pts
+			(xy 118.11 74.93) (xy 118.11 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1891,37 +2800,317 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 53.34) (xy 101.6 53.34)
+			(xy 185.42 72.39) (xy 185.42 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0ab4c875-2b10-4d6a-822c-8466dbfe8f57")
+		(uuid "0a3faca6-0fbf-4118-b198-4c9985c9f924")
 	)
 	(wire
 		(pts
-			(xy 49.53 63.5) (xy 49.53 60.96)
+			(xy 200.66 72.39) (xy 198.12 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0bd84e5c-c178-463e-bc7b-82bd48fbf4c7")
+		(uuid "0a712bf3-61fd-4a08-af05-d5b8441d571e")
 	)
 	(wire
 		(pts
-			(xy 62.23 114.3) (xy 59.69 114.3)
+			(xy 236.22 59.69) (xy 254 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19a5073a-5b15-41ef-b865-5db4f93d9d9d")
+		(uuid "0a845ac4-40df-4c17-a8a5-633ac3ad76bd")
 	)
 	(wire
 		(pts
-			(xy 49.53 50.8) (xy 54.61 50.8)
+			(xy 218.44 113.03) (xy 218.44 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c27f60e-05c4-4694-9579-3363e0c6dbcc")
+	)
+	(wire
+		(pts
+			(xy 38.1 109.22) (xy 35.56 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c634b13-1b3f-48ab-b8ab-3c2df18a51aa")
+	)
+	(wire
+		(pts
+			(xy 220.98 72.39) (xy 223.52 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e394949-147e-4be2-8ad6-cc24806b6b28")
+	)
+	(wire
+		(pts
+			(xy 167.64 72.39) (xy 167.64 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0facc506-3af8-43c6-8421-2470e3ae6322")
+	)
+	(wire
+		(pts
+			(xy 167.64 72.39) (xy 170.18 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12398ffe-4a24-47aa-b2d1-9985e252a7d2")
+	)
+	(wire
+		(pts
+			(xy 71.12 82.55) (xy 69.85 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12dd610c-324a-4e68-b16e-1fce5e4e7135")
+	)
+	(wire
+		(pts
+			(xy 86.36 95.25) (xy 88.9 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12f45ab6-e301-484a-887d-604016ee6544")
+	)
+	(wire
+		(pts
+			(xy 218.44 95.25) (xy 236.22 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1460a476-e752-4985-82ce-783c9a6eec82")
+	)
+	(wire
+		(pts
+			(xy 170.18 107.95) (xy 167.64 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15c59935-e25b-4e66-b617-9560c5072da7")
+	)
+	(wire
+		(pts
+			(xy 254 90.17) (xy 251.46 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19a06cf7-319d-423a-89ca-c5ed380614ce")
+	)
+	(wire
+		(pts
+			(xy 97.79 59.69) (xy 107.95 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a554882-f124-44bf-bac9-96aa544fd696")
+	)
+	(wire
+		(pts
+			(xy 256.54 72.39) (xy 256.54 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e5a0e02-027f-489b-aef1-ff3bb229eb09")
+	)
+	(wire
+		(pts
+			(xy 71.12 92.71) (xy 71.12 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e743ed2-e0ec-4b18-834d-c2619928efd6")
+	)
+	(wire
+		(pts
+			(xy 107.95 59.69) (xy 110.49 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e99238e-fd0b-4745-b4ed-6725f1fb19f1")
+	)
+	(wire
+		(pts
+			(xy 182.88 59.69) (xy 200.66 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "203953f1-8c99-43c6-aa81-4f2ea050b35e")
+	)
+	(wire
+		(pts
+			(xy 254 95.25) (xy 254 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21d36228-0106-456d-81ea-073d708bc568")
+	)
+	(wire
+		(pts
+			(xy 208.28 146.05) (xy 208.28 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2308c859-f150-48eb-a550-2adaa8d1a824")
+	)
+	(wire
+		(pts
+			(xy 45.72 100.33) (xy 68.58 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23625c50-0ccd-4b4e-bc31-bc8bff8277e2")
+	)
+	(wire
+		(pts
+			(xy 218.44 59.69) (xy 218.44 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2539231f-a53e-4642-b752-0447ba55a75d")
+	)
+	(wire
+		(pts
+			(xy 35.56 111.76) (xy 35.56 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2643313d-7a1d-4502-befd-0f44e48bcc17")
+	)
+	(wire
+		(pts
+			(xy 236.22 95.25) (xy 236.22 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2960aa49-c030-444d-bac6-ffa04d9e368b")
+	)
+	(wire
+		(pts
+			(xy 220.98 90.17) (xy 220.98 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29bbd89a-db93-45d4-93c6-3e4127f1b0f7")
+	)
+	(wire
+		(pts
+			(xy 220.98 44.45) (xy 220.98 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30c0e1b5-63de-44c1-8a78-2b924b59884c")
+	)
+	(wire
+		(pts
+			(xy 220.98 54.61) (xy 223.52 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "310ef206-03ca-4700-b677-59745a63c11f")
+	)
+	(wire
+		(pts
+			(xy 182.88 72.39) (xy 180.34 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "315e7f45-3e21-405e-a189-8513ab013b9c")
+	)
+	(wire
+		(pts
+			(xy 236.22 77.47) (xy 254 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "336ddbed-d471-4e13-9883-6818c1cc6ba9")
+	)
+	(wire
+		(pts
+			(xy 52.07 82.55) (xy 52.07 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33bd2457-f471-4073-9c08-236f89d9f2e9")
+	)
+	(wire
+		(pts
+			(xy 182.88 113.03) (xy 200.66 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c7ac09-110c-4054-ac7e-d8a589c3c553")
+	)
+	(wire
+		(pts
+			(xy 82.55 57.15) (xy 87.63 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1931,17 +3120,177 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 114.3) (xy 72.39 114.3)
+			(xy 182.88 95.25) (xy 182.88 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4c1a07e5-bb3e-4701-9306-0902d0e541e5")
+		(uuid "34f35ca8-f6c0-4732-938e-fbff7707d4fd")
 	)
 	(wire
 		(pts
-			(xy 101.6 114.3) (xy 101.6 116.84)
+			(xy 182.88 77.47) (xy 182.88 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36e26412-7802-47eb-8981-fed2d2c72a64")
+	)
+	(wire
+		(pts
+			(xy 185.42 72.39) (xy 187.96 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37308653-93a2-49bc-982f-0834993df98f")
+	)
+	(wire
+		(pts
+			(xy 53.34 97.79) (xy 88.9 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d22b197-4e40-4f4b-8c89-facefebfb1b5")
+	)
+	(wire
+		(pts
+			(xy 228.6 140.97) (xy 226.06 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d7c2223-7bd3-4604-97bb-ba115c7641cb")
+	)
+	(wire
+		(pts
+			(xy 50.8 85.09) (xy 50.8 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40c99048-c71c-4516-bb50-a0a930deafcb")
+	)
+	(wire
+		(pts
+			(xy 182.88 107.95) (xy 180.34 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "416e3047-da3b-4561-9d93-048b99d1a8e2")
+	)
+	(wire
+		(pts
+			(xy 71.12 85.09) (xy 71.12 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41c221f4-0f75-4ef6-b9c7-a7579d093391")
+	)
+	(wire
+		(pts
+			(xy 271.78 77.47) (xy 271.78 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42eeee12-15ba-49aa-bb4b-78c7e09372a2")
+	)
+	(wire
+		(pts
+			(xy 238.76 72.39) (xy 238.76 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4785b7c3-4b0c-41a4-9fb5-cbc24c23d812")
+	)
+	(wire
+		(pts
+			(xy 82.55 67.31) (xy 82.55 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "482315f8-9d0e-43b3-ac9f-8e51cfd36795")
+	)
+	(wire
+		(pts
+			(xy 208.28 138.43) (xy 210.82 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48bf90c8-b210-487d-b412-a350887323fd")
+	)
+	(wire
+		(pts
+			(xy 254 54.61) (xy 251.46 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4974432a-4a0d-4199-89fd-88bba93e6c5b")
+	)
+	(wire
+		(pts
+			(xy 185.42 90.17) (xy 187.96 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cbcc721-7b7b-49c9-870c-4a710ecf36a9")
+	)
+	(wire
+		(pts
+			(xy 254 77.47) (xy 254 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dba0b27-f41f-40f7-a889-1a98488d45d4")
+	)
+	(wire
+		(pts
+			(xy 86.36 90.17) (xy 88.9 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4df97f04-62d2-491d-b355-cb604eeea23c")
+	)
+	(wire
+		(pts
+			(xy 69.85 82.55) (xy 69.85 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f31253d-26c6-467a-8849-b1c853df2789")
+	)
+	(wire
+		(pts
+			(xy 107.95 135.89) (xy 107.95 138.43)
 		)
 		(stroke
 			(width 0)
@@ -1951,7 +3300,17 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 91.44) (xy 72.39 91.44)
+			(xy 236.22 54.61) (xy 233.68 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53474653-310e-4ce7-8b3a-b29bda788a90")
+	)
+	(wire
+		(pts
+			(xy 88.9 113.03) (xy 78.74 113.03)
 		)
 		(stroke
 			(width 0)
@@ -1961,7 +3320,217 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 53.34) (xy 49.53 50.8)
+			(xy 271.78 59.69) (xy 271.78 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53bf03d3-d98f-4b7b-bcf5-f6e0c54d83a9")
+	)
+	(wire
+		(pts
+			(xy 200.66 113.03) (xy 218.44 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5487aab2-cb3f-4b91-ae97-726423d573b0")
+	)
+	(wire
+		(pts
+			(xy 236.22 95.25) (xy 254 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56d772bc-e507-40fc-9177-365793daf68d")
+	)
+	(wire
+		(pts
+			(xy 68.58 92.71) (xy 68.58 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57744cd4-303d-4e8e-a565-84bef0700d7a")
+	)
+	(wire
+		(pts
+			(xy 218.44 107.95) (xy 215.9 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59280da4-83a2-4e56-ba6d-ec17893d3397")
+	)
+	(wire
+		(pts
+			(xy 200.66 77.47) (xy 218.44 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59e60f26-46a4-4d5f-a7eb-cc77c6fa2e65")
+	)
+	(wire
+		(pts
+			(xy 107.95 59.69) (xy 107.95 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b4e55ef-550a-4cae-9e8e-3c90c806e27e")
+	)
+	(wire
+		(pts
+			(xy 236.22 113.03) (xy 236.22 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ff3791d-88d7-4898-bdf0-aafed6d1417d")
+	)
+	(wire
+		(pts
+			(xy 203.2 72.39) (xy 205.74 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "602c79c2-fbb9-420a-9a0a-80a10a009524")
+	)
+	(wire
+		(pts
+			(xy 167.64 44.45) (xy 167.64 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6105a051-6350-41db-9ff2-87dc367ac54d")
+	)
+	(wire
+		(pts
+			(xy 167.64 90.17) (xy 167.64 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63135b12-bb29-4135-ae23-fa00b705fdb9")
+	)
+	(wire
+		(pts
+			(xy 241.3 107.95) (xy 238.76 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63436470-d82f-47fe-a014-504022af4ff4")
+	)
+	(wire
+		(pts
+			(xy 71.12 100.33) (xy 88.9 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "642197dc-1904-4225-bfd7-517b257d34fd")
+	)
+	(wire
+		(pts
+			(xy 200.66 77.47) (xy 200.66 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65930aad-0f7c-4043-94b4-de8dac94a7ec")
+	)
+	(wire
+		(pts
+			(xy 271.78 90.17) (xy 269.24 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65d80bc2-a0ee-4532-838b-1b1c3af09a84")
+	)
+	(wire
+		(pts
+			(xy 86.36 102.87) (xy 88.9 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "663a9755-266d-452c-9140-2ff53f693db4")
+	)
+	(wire
+		(pts
+			(xy 137.16 92.71) (xy 139.7 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66a3ca17-7d81-4328-a40a-5a6e38a063f4")
+	)
+	(wire
+		(pts
+			(xy 254 59.69) (xy 271.78 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67977cc2-1946-43c2-afda-0f376e11bcea")
+	)
+	(wire
+		(pts
+			(xy 259.08 107.95) (xy 256.54 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a81c5f9-22e3-421f-bcf1-9c16000c34b3")
+	)
+	(wire
+		(pts
+			(xy 200.66 59.69) (xy 200.66 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f1bc8b0-9b99-4d42-b96d-39b05f67f904")
+	)
+	(wire
+		(pts
+			(xy 35.56 109.22) (xy 35.56 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d4c23f-d6ef-4467-9bae-30941400c8b7")
+	)
+	(wire
+		(pts
+			(xy 82.55 59.69) (xy 82.55 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1971,7 +3540,67 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 116.84) (xy 106.68 119.38)
+			(xy 218.44 72.39) (xy 215.9 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "739b323a-760a-4d0b-91f8-456ae2c8e45c")
+	)
+	(wire
+		(pts
+			(xy 218.44 59.69) (xy 236.22 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73b49551-8d3b-40a7-bfab-946c960699bc")
+	)
+	(wire
+		(pts
+			(xy 200.66 59.69) (xy 218.44 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "742a831e-674f-4c52-969c-7af6a39b04c4")
+	)
+	(wire
+		(pts
+			(xy 139.7 107.95) (xy 137.16 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7562f621-1729-4865-9bf9-3fce6a787af5")
+	)
+	(wire
+		(pts
+			(xy 220.98 90.17) (xy 223.52 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76141fad-5857-4b7f-a0c7-b697d34946c9")
+	)
+	(wire
+		(pts
+			(xy 185.42 54.61) (xy 187.96 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79229b33-ac01-40c4-95fc-2133fa02fd11")
+	)
+	(wire
+		(pts
+			(xy 113.03 138.43) (xy 113.03 140.97)
 		)
 		(stroke
 			(width 0)
@@ -1981,7 +3610,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 101.6) (xy 82.55 101.6)
+			(xy 73.66 123.19) (xy 88.9 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1991,7 +3620,147 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 99.06) (xy 82.55 99.06)
+			(xy 236.22 107.95) (xy 233.68 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b4fbed1-787c-4afd-a934-bae19be8311e")
+	)
+	(wire
+		(pts
+			(xy 200.66 107.95) (xy 198.12 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b6b6aac-d4b5-420c-b1d5-84d131df38c8")
+	)
+	(wire
+		(pts
+			(xy 228.6 138.43) (xy 226.06 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bae2d73-ab41-4508-9511-cfbfda92d546")
+	)
+	(wire
+		(pts
+			(xy 182.88 95.25) (xy 200.66 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf486b8-203e-4595-9f4b-c68e3a9c6803")
+	)
+	(wire
+		(pts
+			(xy 200.66 113.03) (xy 200.66 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d16f4b4-4957-4805-90a5-9a4a29b72ee4")
+	)
+	(wire
+		(pts
+			(xy 236.22 113.03) (xy 254 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dd06081-7343-4e85-9286-906b1efea032")
+	)
+	(wire
+		(pts
+			(xy 182.88 59.69) (xy 182.88 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e4f1d91-a06b-4ff0-9947-90bddc123d16")
+	)
+	(wire
+		(pts
+			(xy 182.88 54.61) (xy 180.34 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80e6f93d-528b-405c-bf22-795dfe2afe9a")
+	)
+	(wire
+		(pts
+			(xy 254 95.25) (xy 271.78 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80ed47f7-f811-4ab6-9112-d779a027d475")
+	)
+	(wire
+		(pts
+			(xy 182.88 113.03) (xy 182.88 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8108c327-f820-47e1-9b1a-e0fec5a5d5d9")
+	)
+	(wire
+		(pts
+			(xy 208.28 143.51) (xy 210.82 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8137d0b3-aac5-4ade-a2b9-8ed98db1151d")
+	)
+	(wire
+		(pts
+			(xy 38.1 106.68) (xy 38.1 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8300cc1c-6b5f-4695-8ece-10072498ffc8")
+	)
+	(wire
+		(pts
+			(xy 236.22 77.47) (xy 236.22 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "830202d8-db02-41d8-b4cb-874e99511eac")
+	)
+	(wire
+		(pts
+			(xy 68.58 82.55) (xy 69.85 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "846bfa65-3a62-4a16-a1c5-8b2523a39e2a")
+	)
+	(wire
+		(pts
+			(xy 73.66 120.65) (xy 88.9 120.65)
 		)
 		(stroke
 			(width 0)
@@ -2001,17 +3770,327 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 114.3) (xy 59.69 116.84)
+			(xy 107.95 57.15) (xy 107.95 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9629ce20-8c75-4c6a-ac7e-f1ffe2518990")
+		(uuid "873415d6-6547-4346-8931-314f89ce34ae")
 	)
 	(wire
 		(pts
-			(xy 111.76 116.84) (xy 106.68 116.84)
+			(xy 50.8 92.71) (xy 50.8 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8854c198-f941-4cb3-88d8-27f4637756f0")
+	)
+	(wire
+		(pts
+			(xy 254 72.39) (xy 251.46 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88e9638e-cc86-4bdf-8335-95db7ee2ec99")
+	)
+	(wire
+		(pts
+			(xy 236.22 90.17) (xy 233.68 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d2dc49c-8454-470a-aa60-5e90dbc2b782")
+	)
+	(wire
+		(pts
+			(xy 236.22 72.39) (xy 233.68 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e09c15e-fb37-42b1-bf84-cfe1f3c023b4")
+	)
+	(wire
+		(pts
+			(xy 271.78 113.03) (xy 271.78 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ee2ed94-6a41-404e-9783-be1e93a36e50")
+	)
+	(wire
+		(pts
+			(xy 53.34 85.09) (xy 53.34 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94856367-27db-44c2-92d8-6ed7cd9e1698")
+	)
+	(wire
+		(pts
+			(xy 256.54 54.61) (xy 256.54 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95ac58d7-997d-498e-aea5-e79e438e1e5f")
+	)
+	(wire
+		(pts
+			(xy 220.98 72.39) (xy 220.98 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95fa4112-b965-4edf-a880-4cf4aa40c6ee")
+	)
+	(wire
+		(pts
+			(xy 182.88 90.17) (xy 180.34 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96041db8-9fdd-4585-a575-96c060f423dc")
+	)
+	(wire
+		(pts
+			(xy 256.54 90.17) (xy 256.54 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "969000ec-0c0d-47fe-a480-920ac97f5637")
+	)
+	(wire
+		(pts
+			(xy 238.76 54.61) (xy 241.3 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98fbb3bd-b582-4799-bc4a-1880ed9655d2")
+	)
+	(wire
+		(pts
+			(xy 80.01 69.85) (xy 82.55 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b98012-aae6-4fa4-93af-e8adec36013d")
+	)
+	(wire
+		(pts
+			(xy 203.2 54.61) (xy 205.74 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b70190c-f7dd-4ac7-9efb-78304b3b8533")
+	)
+	(wire
+		(pts
+			(xy 68.58 100.33) (xy 71.12 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0ca4f22-89af-4b54-acee-38d42df00584")
+	)
+	(wire
+		(pts
+			(xy 187.96 107.95) (xy 185.42 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1f95501-a273-45bb-9c4f-d912e2a1599f")
+	)
+	(wire
+		(pts
+			(xy 53.34 92.71) (xy 53.34 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a218581e-68bf-441a-8e5f-033fa70ee7b1")
+	)
+	(wire
+		(pts
+			(xy 50.8 82.55) (xy 52.07 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a37ffc48-c118-4fc3-a298-0b87295303ec")
+	)
+	(wire
+		(pts
+			(xy 271.78 107.95) (xy 269.24 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6cc3ae4-3972-4c31-a36e-49574e58dd55")
+	)
+	(wire
+		(pts
+			(xy 238.76 90.17) (xy 238.76 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a876c17d-9e0f-47d8-bdd6-36a478df4ea7")
+	)
+	(wire
+		(pts
+			(xy 271.78 54.61) (xy 269.24 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8c15720-3947-4b6f-996e-27d4ea1afc99")
+	)
+	(wire
+		(pts
+			(xy 139.7 110.49) (xy 137.16 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aad30620-d41a-4a84-a662-bd71f5066ff7")
+	)
+	(wire
+		(pts
+			(xy 256.54 44.45) (xy 256.54 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab8d4f8a-3bbd-4aa8-9476-3f482b7e96da")
+	)
+	(wire
+		(pts
+			(xy 68.58 85.09) (xy 68.58 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abba6ae4-7a42-42d7-8926-7ac0764244c5")
+	)
+	(wire
+		(pts
+			(xy 200.66 95.25) (xy 218.44 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aca4e43e-04c0-4a09-a8b3-a1f2f22a71fd")
+	)
+	(wire
+		(pts
+			(xy 139.7 87.63) (xy 137.16 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adc63fbe-ebcb-438e-849d-82edcc4fe34a")
+	)
+	(wire
+		(pts
+			(xy 203.2 90.17) (xy 205.74 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ade8af79-48b4-4b12-8723-f1754f8a44fa")
+	)
+	(wire
+		(pts
+			(xy 203.2 54.61) (xy 203.2 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afc750ec-8553-481b-8ba3-f916a793cd2b")
+	)
+	(wire
+		(pts
+			(xy 203.2 44.45) (xy 203.2 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2a84cf0-0871-4fc5-9ad1-952ea1721c16")
+	)
+	(wire
+		(pts
+			(xy 236.22 59.69) (xy 236.22 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba1ea6e6-259d-4f21-82df-9d124cf3274c")
+	)
+	(wire
+		(pts
+			(xy 139.7 90.17) (xy 137.16 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba54cdad-0a0b-4227-bd5d-c8e1bf1ee231")
+	)
+	(wire
+		(pts
+			(xy 165.1 95.25) (xy 182.88 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb5a6ae3-e754-43eb-89e7-e3dd2ff499a3")
+	)
+	(wire
+		(pts
+			(xy 118.11 138.43) (xy 113.03 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2021,17 +4100,87 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 55.88) (xy 106.68 58.42)
+			(xy 185.42 54.61) (xy 185.42 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c5bd0b59-545b-4b76-9e68-e1f1fd8794ed")
+		(uuid "bfb9068c-b2d8-48e6-9115-29516633bfba")
 	)
 	(wire
 		(pts
-			(xy 72.39 93.98) (xy 62.23 93.98)
+			(xy 238.76 54.61) (xy 238.76 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3ea0026-7531-4d14-9618-663013c4009f")
+	)
+	(wire
+		(pts
+			(xy 167.64 54.61) (xy 170.18 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5190c30-2d7e-47e3-97a6-137dfb0934ad")
+	)
+	(wire
+		(pts
+			(xy 256.54 90.17) (xy 259.08 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8232772-f0e0-4cc4-ae5d-4a40a1df08f3")
+	)
+	(wire
+		(pts
+			(xy 86.36 105.41) (xy 88.9 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9722167-b616-4b39-bc46-9ef6db461b87")
+	)
+	(wire
+		(pts
+			(xy 218.44 95.25) (xy 218.44 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbbeb9de-20f5-4012-a6c9-ba81f8b1bd4d")
+	)
+	(wire
+		(pts
+			(xy 254 113.03) (xy 254 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbfa43e9-8d35-4efa-9d38-461aaa1c9aab")
+	)
+	(wire
+		(pts
+			(xy 254 107.95) (xy 251.46 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccb30450-ae7c-4b1e-bfeb-c6f2ed8eda90")
+	)
+	(wire
+		(pts
+			(xy 78.74 115.57) (xy 73.66 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2041,7 +4190,97 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 50.8) (xy 111.76 53.34)
+			(xy 238.76 72.39) (xy 241.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d145f625-83ae-4143-8908-94b52758bdba")
+	)
+	(wire
+		(pts
+			(xy 185.42 44.45) (xy 185.42 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d18b28d2-a116-498d-bcd4-6ac1ed78fde7")
+	)
+	(wire
+		(pts
+			(xy 200.66 54.61) (xy 198.12 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d220bc5d-6d8c-4597-8d77-7db7b137104a")
+	)
+	(wire
+		(pts
+			(xy 254 77.47) (xy 271.78 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2eff9d8-ca6d-404d-b96e-078c4801c469")
+	)
+	(wire
+		(pts
+			(xy 238.76 44.45) (xy 238.76 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d381cb1a-086b-4f44-8ac0-1d7981cfc9eb")
+	)
+	(wire
+		(pts
+			(xy 254 59.69) (xy 254 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d448a637-ae69-45f1-a69c-0855c715e82b")
+	)
+	(wire
+		(pts
+			(xy 218.44 113.03) (xy 236.22 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d545eaed-d707-4b09-91d7-4d8fb9c2e84b")
+	)
+	(wire
+		(pts
+			(xy 200.66 95.25) (xy 200.66 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d89573b4-6921-4014-a339-d799f89b80ec")
+	)
+	(wire
+		(pts
+			(xy 238.76 90.17) (xy 241.3 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9d07e3c-c823-41c8-b3d1-784ce03a5f91")
+	)
+	(wire
+		(pts
+			(xy 118.11 72.39) (xy 118.11 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2051,7 +4290,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 53.34) (xy 114.3 53.34)
+			(xy 118.11 74.93) (xy 120.65 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2061,17 +4300,47 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 50.8) (xy 101.6 53.34)
+			(xy 218.44 54.61) (xy 215.9 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "db444da8-1045-4e9b-8d64-c7e67bfbf92d")
+		(uuid "db59113c-7210-4af7-a6a5-2676442f5dc0")
 	)
 	(wire
 		(pts
-			(xy 72.39 91.44) (xy 72.39 93.98)
+			(xy 223.52 107.95) (xy 220.98 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de18d5e2-14f4-428e-a58c-6437ea8db4bd")
+	)
+	(wire
+		(pts
+			(xy 53.34 82.55) (xy 52.07 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deef3427-6106-4bb6-bced-6fb9499c9ece")
+	)
+	(wire
+		(pts
+			(xy 220.98 54.61) (xy 220.98 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df8c27dd-edf4-4f60-8b4e-de2f5ab50ab3")
+	)
+	(wire
+		(pts
+			(xy 78.74 113.03) (xy 78.74 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2081,7 +4350,17 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 116.84) (xy 106.68 116.84)
+			(xy 86.36 87.63) (xy 88.9 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2e9f9e0-7c7a-4018-a8b6-198b8a2f6f27")
+	)
+	(wire
+		(pts
+			(xy 107.95 138.43) (xy 113.03 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2091,17 +4370,47 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 53.34) (xy 101.6 58.42)
+			(xy 271.78 95.25) (xy 271.78 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e768467e-2e03-45e1-96ff-6eb8be3aeb03")
+		(uuid "e5149ea1-ab1e-4c55-8988-18d6a56f36d1")
 	)
 	(wire
 		(pts
-			(xy 106.68 114.3) (xy 106.68 116.84)
+			(xy 165.1 77.47) (xy 182.88 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6c5ceff-4154-434a-a280-0c760ecf4347")
+	)
+	(wire
+		(pts
+			(xy 218.44 77.47) (xy 236.22 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e732305f-6d45-4061-a4cc-324f8cc49544")
+	)
+	(wire
+		(pts
+			(xy 45.72 97.79) (xy 50.8 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7f82c27-5ac0-4487-b389-c1c044e4cd12")
+	)
+	(wire
+		(pts
+			(xy 113.03 135.89) (xy 113.03 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2111,7 +4420,127 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 114.3) (xy 111.76 116.84)
+			(xy 256.54 54.61) (xy 259.08 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9d092f2-2a43-4773-a3cf-3551fe54832b")
+	)
+	(wire
+		(pts
+			(xy 185.42 90.17) (xy 185.42 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ead0257b-11ba-45b7-b058-ff8586d7dc49")
+	)
+	(wire
+		(pts
+			(xy 228.6 133.35) (xy 226.06 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed79a852-4919-4e9f-b6a2-ed5383b12cd6")
+	)
+	(wire
+		(pts
+			(xy 86.36 92.71) (xy 88.9 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efee4875-ee84-49c9-b5d3-5c9410ff6083")
+	)
+	(wire
+		(pts
+			(xy 203.2 72.39) (xy 203.2 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f06ebfb2-1e1c-4b7f-819b-d523dc543e29")
+	)
+	(wire
+		(pts
+			(xy 218.44 77.47) (xy 218.44 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f234edc4-2049-4349-bc1d-509072898311")
+	)
+	(wire
+		(pts
+			(xy 167.64 90.17) (xy 170.18 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f27aeff6-1761-41df-9ac7-66b3f2a4dbd1")
+	)
+	(wire
+		(pts
+			(xy 254 113.03) (xy 271.78 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f330c806-6e36-4cbb-8aea-76eff85595ea")
+	)
+	(wire
+		(pts
+			(xy 182.88 77.47) (xy 200.66 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f38657eb-a016-4165-af65-d192b3f649de")
+	)
+	(wire
+		(pts
+			(xy 228.6 135.89) (xy 226.06 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4daa551-f995-4281-86f9-a8342b52c71c")
+	)
+	(wire
+		(pts
+			(xy 50.8 97.79) (xy 53.34 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f63c2f3c-89ce-4333-97a0-8b5daf05e7f0")
+	)
+	(wire
+		(pts
+			(xy 167.64 54.61) (xy 167.64 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9d4304e-f89b-4fd9-b96b-701e66815ce5")
+	)
+	(wire
+		(pts
+			(xy 118.11 135.89) (xy 118.11 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2119,8 +4548,48 @@
 		)
 		(uuid "feb444fb-9bd5-4455-9063-a1d21fee8b78")
 	)
+	(wire
+		(pts
+			(xy 165.1 59.69) (xy 182.88 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fee7b07c-eba4-4162-b9ef-79c7c6d74e99")
+	)
+	(label "COL4"
+		(at 86.36 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1fec1bca-8751-424c-9ab3-ccb89ec7b686")
+	)
+	(label "SCL"
+		(at 86.36 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "33a2cc56-fd68-447b-b55a-2230ac47be49")
+	)
+	(label "COL5"
+		(at 238.76 44.45 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36326956-421e-4cce-8223-8ecd08c5a6bc")
+	)
 	(label "SWDCLK"
-		(at 80.01 99.06 180)
+		(at 86.36 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2129,8 +4598,28 @@
 		)
 		(uuid "395b67dd-ec7e-46ac-bd3b-5b2ec48e1165")
 	)
+	(label "ROW1"
+		(at 165.1 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "41b09e3c-cb55-4cc8-a518-3ceceab9da34")
+	)
+	(label "ROW2"
+		(at 165.1 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "46a10158-20b4-4f0b-b333-184b3028888b")
+	)
 	(label "~{RESET}"
-		(at 80.01 91.44 180)
+		(at 86.36 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2139,8 +4628,28 @@
 		)
 		(uuid "5936e6bc-65b7-4e19-aa57-5613cb43fdbc")
 	)
+	(label "COL6"
+		(at 256.54 44.45 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b13a537-e0c4-4221-81e9-21757f092480")
+	)
+	(label "ROW5"
+		(at 139.7 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f469006-285b-496c-85b0-bd698de153f8")
+	)
 	(label "SWDIO"
-		(at 80.01 101.6 180)
+		(at 86.36 123.19 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2149,259 +4658,229 @@
 		)
 		(uuid "666f7a0e-55f1-49a5-8fc2-bb32d819a80a")
 	)
-	(label "~{RESET}"
-		(at 74.93 114.3 0)
+	(label "ROW5"
+		(at 208.28 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6bedf3e5-9188-4330-80f9-392275aa4101")
+	)
+	(label "COL2"
+		(at 228.6 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "7376236e-a07e-4137-a8d4-3edf38d3dfcc")
+		(uuid "6f86cc9e-c3eb-47b0-b165-3c185a5619e8")
 	)
-	(global_label "ROW4"
-		(shape input)
-		(at 143.51 64.77 0)
-		(fields_autoplaced yes)
+	(label "COL3"
+		(at 228.6 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "04912c90-73b6-4f92-9496-a07d9f5ad700")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.7566 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "7518933e-8872-4305-bc77-d8a80ba775e5")
 	)
-	(global_label "COL1"
-		(shape input)
-		(at 143.51 39.37 0)
-		(fields_autoplaced yes)
+	(label "ROW4"
+		(at 139.7 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "188e4f99-e24d-40fe-8e6d-be6116d38fdc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.3333 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "7600fa9e-7f92-4877-8cb8-47770e95bb79")
 	)
-	(global_label "ROW2"
-		(shape input)
-		(at 143.51 59.69 0)
-		(fields_autoplaced yes)
+	(label "COL5"
+		(at 228.6 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "4e229a5d-5ea1-4cc0-a725-263ba687f0f4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.7566 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "7a3bd0e7-d7eb-4ed7-9d46-331c74c74e49")
 	)
-	(global_label "ROW3"
-		(shape input)
-		(at 143.51 62.23 0)
-		(fields_autoplaced yes)
+	(label "COL1"
+		(at 86.36 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right bottom)
 		)
-		(uuid "62a9629c-6e97-483b-8e12-b4ba92d5ad00")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.7566 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "9438bdb2-a149-4f55-80d9-fc8aa6bc924d")
 	)
-	(global_label "COL3"
-		(shape input)
-		(at 143.51 44.45 0)
-		(fields_autoplaced yes)
+	(label "COL3"
+		(at 203.2 44.45 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "81f6c3d9-216c-49db-a210-4b7c94fdd09d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.3333 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "9d4abd6d-05b2-4ba1-a18d-dc49d75684de")
 	)
-	(global_label "COL6"
-		(shape input)
-		(at 143.51 52.07 0)
-		(fields_autoplaced yes)
+	(label "ROW4"
+		(at 165.1 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right bottom)
 		)
-		(uuid "a102bd11-32e5-45f2-a030-1e5e94337067")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.3333 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "9de9d0f5-9994-4342-97df-2ae6bbfe7063")
 	)
-	(global_label "COL4"
-		(shape input)
-		(at 143.51 46.99 0)
-		(fields_autoplaced yes)
+	(label "ROW3"
+		(at 139.626 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "abdd60d0-9667-4e2e-949a-aeccd7930e14")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.3333 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "a4c7fec9-38cc-44d8-8602-b47858688b38")
 	)
-	(global_label "COL5"
-		(shape input)
-		(at 143.51 49.53 0)
-		(fields_autoplaced yes)
+	(label "ROW2"
+		(at 139.7 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "cd118c36-ad93-4216-900a-ada87dd80f0e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.3333 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "ac960f15-2b81-48b6-b527-a8450c2fb5db")
 	)
-	(global_label "COL2"
-		(shape input)
-		(at 143.51 41.91 0)
-		(fields_autoplaced yes)
+	(label "COL6"
+		(at 86.36 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right bottom)
 		)
-		(uuid "ce688bd9-e78a-464c-ace4-62f700c07dc7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.3333 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "ae614b07-b9fd-4708-b0d9-195389dfa5c9")
 	)
-	(global_label "ROW1"
-		(shape input)
-		(at 143.51 57.15 0)
-		(fields_autoplaced yes)
+	(label "COL1"
+		(at 167.64 44.45 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "fdc5d5d2-8d1d-4bdb-8a7d-f8bbfd3ede6d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.7566 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+		(uuid "aea3e73c-811e-4b25-8a4e-c14832756131")
+	)
+	(label "COL3"
+		(at 86.36 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right bottom)
 		)
+		(uuid "b0f89786-5d68-409d-a942-aa710c2c2f69")
+	)
+	(label "SDA"
+		(at 86.36 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bbf2030a-71a6-4af4-ba71-fba26ab21021")
+	)
+	(label "COL1"
+		(at 228.6 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3e63317-c9bf-4614-8e37-659277bc022f")
+	)
+	(label "COL4"
+		(at 228.6 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c429521a-7501-49a4-9726-9cf4df20c9b2")
+	)
+	(label "COL4"
+		(at 220.98 44.45 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d13da1eb-4754-4820-a6c2-b16d720a8c6f")
+	)
+	(label "ROW3"
+		(at 165.1 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d2acf975-6975-4e4c-8e39-233268366f57")
+	)
+	(label "COL5"
+		(at 86.36 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eea3dad3-86d4-4cf9-8472-11a8a57305c0")
+	)
+	(label "ROW1"
+		(at 139.7 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4c16ef5-d786-458e-be65-bb029dc313f9")
+	)
+	(label "COL2"
+		(at 185.42 44.45 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7e3f731-277e-43b0-9fc8-6740ae80f8a9")
+	)
+	(label "COL2"
+		(at 86.36 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fc0c710b-bfff-429a-aad7-4b2cda9a4401")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 59.69 116.84 0)
+		(lib_id "Switch:SW_Push")
+		(at 228.6 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2410,10 +4889,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "064d2af9-8350-4254-be1e-d4f146a23f0e")
-		(property "Reference" "#PWR010"
-			(at 59.69 123.19 0)
-			(hide yes)
+		(uuid "10a3bb6c-a256-459a-bc8f-37dfa955c550")
+		(property "Reference" "SW18"
+			(at 228.6 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2422,8 +4900,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 59.69 121.92 0)
+		(property "Value" "PG1350"
+			(at 228.6 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2432,8 +4910,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 59.69 116.84 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 228.6 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2444,7 +4922,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 116.84 0)
+			(at 228.6 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2454,8 +4932,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 116.84 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 228.6 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2464,14 +4942,17 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "2"
+			(uuid "c91ccce6-9e74-4fa7-a9fe-8e6067fbfd11")
 		)
 		(pin "1"
-			(uuid "1775ecf8-41e6-4e03-a492-3bd18ac7e01d")
+			(uuid "80f23bc9-2292-4c59-ae72-f197eca39c2e")
 		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR010")
+					(reference "SW18")
 					(unit 1)
 				)
 			)
@@ -2479,7 +4960,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 119.38 0)
+		(at 113.03 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2489,8 +4970,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "14699175-f5d6-4051-871c-149eae80bf6a")
-		(property "Reference" "#PWR02"
-			(at 106.68 125.73 0)
+		(property "Reference" "#PWR09"
+			(at 113.03 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2501,7 +4982,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 124.46 0)
+			(at 113.03 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2511,7 +4992,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 119.38 0)
+			(at 113.03 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2522,7 +5003,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 119.38 0)
+			(at 113.03 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2533,7 +5014,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 119.38 0)
+			(at 113.03 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2549,15 +5030,15 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR02")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 59.69 63.5 0)
+		(lib_id "Switch:SW_Push")
+		(at 175.26 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2566,10 +5047,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "21ff37f4-f5f6-4c1e-acae-6ac4a9f0bc5a")
-		(property "Reference" "#PWR06"
-			(at 59.69 69.85 0)
-			(hide yes)
+		(uuid "1b945a38-8992-43aa-80cc-6b2e464c5224")
+		(property "Reference" "SW5"
+			(at 175.26 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2578,8 +5058,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 59.69 68.58 0)
+		(property "Value" "PG1350"
+			(at 175.26 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2588,8 +5068,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 59.69 63.5 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 175.26 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2600,7 +5080,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 63.5 0)
+			(at 175.26 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 175.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f703e46e-f39b-4e12-a0ff-ce9fb898a1c3")
+		)
+		(pin "1"
+			(uuid "fb51faaa-4794-48fa-9d11-9449dbadae69")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21ff37f4-f5f6-4c1e-acae-6ac4a9f0bc5a")
+		(property "Reference" "#PWR06"
+			(at 92.71 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2611,7 +5172,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 63.5 0)
+			(at 92.71 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2634,8 +5195,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 177.8 90.17 0)
+		(lib_id "Switch:SW_Push")
+		(at 228.6 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2644,10 +5205,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "30908557-cc99-4dd5-ae2c-2501f2da4a20")
-		(property "Reference" "#PWR01"
-			(at 177.8 96.52 0)
-			(hide yes)
+		(uuid "2f35c8f5-13fc-42d4-ab4b-8d8f5f5b5cfc")
+		(property "Reference" "SW15"
+			(at 228.6 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2656,8 +5216,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 177.8 95.25 0)
+		(property "Value" "PG1350"
+			(at 228.6 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2666,8 +5226,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 177.8 90.17 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 228.6 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2678,7 +5238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 90.17 0)
+			(at 228.6 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2688,8 +5248,88 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 90.17 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 228.6 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c1b36498-11df-4c34-b5ae-ccd466f5ae3b")
+		)
+		(pin "1"
+			(uuid "04f9229e-0a77-4300-900c-b1d44871beb8")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SP5T_NR01105")
+		(at 218.44 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33587a17-6262-49e3-9575-00a3713eba42")
+		(property "Reference" "SW2"
+			(at 218.44 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SKRHAB"
+			(at 218.44 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:SKRHAB_REVERSIBLE"
+			(at 218.44 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2700,12 +5340,30 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd0fb932-af84-4f6c-a6f9-345570ab1d84")
+			(uuid "af54747d-222e-4f94-86ad-ab2ee836fd02")
+		)
+		(pin "3"
+			(uuid "655f28c3-2473-4fec-a730-818d75a820fe")
+		)
+		(pin "4"
+			(uuid "a00b49ae-9bd4-44a0-bea1-603c33b7fdd6")
+		)
+		(pin "C"
+			(uuid "5ec3d7b3-cc12-42ef-81fc-7914e3304752")
+		)
+		(pin "2"
+			(uuid "4ffae99a-9dda-4dcf-9739-b653849423be")
+		)
+		(pin "5"
+			(uuid "21414478-6c42-4f0e-913a-f3e8d1b4b8ca")
+		)
+		(pin "MP"
+			(uuid "6b81f972-4672-40f5-811d-82ca2efd2987")
 		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR01")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -2713,7 +5371,7 @@
 	)
 	(symbol
 		(lib_id "Custom_Parts:MSK12C02")
-		(at 59.69 50.8 0)
+		(at 92.71 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2723,8 +5381,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44b4f603-53aa-4f4d-a1d5-1ae2e6d10d5c")
-		(property "Reference" "SW3"
-			(at 59.69 41.91 0)
+		(property "Reference" "SW1"
+			(at 92.71 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2734,7 +5392,7 @@
 			)
 		)
 		(property "Value" "MSK12C02"
-			(at 59.69 44.45 0)
+			(at 92.71 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2744,7 +5402,7 @@
 			)
 		)
 		(property "Footprint" "Custom_Parts:MSK12C02"
-			(at 59.69 50.8 0)
+			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2755,7 +5413,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 58.42 0)
+			(at 92.71 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2766,7 +5424,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 59.69 50.8 0)
+			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2777,7 +5435,7 @@
 			)
 		)
 		(property "JLC Part" "C431541"
-			(at 59.69 50.8 0)
+			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,7 +5446,7 @@
 			)
 		)
 		(property "Manufacturer Part" "MSK12C02-HB"
-			(at 59.69 50.8 0)
+			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2813,15 +5471,15 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "SW3")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 111.76 50.8 0)
+		(lib_id "Switch:SW_Push")
+		(at 264.16 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2830,10 +5488,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5ed832ff-70b7-42f2-8d42-5ddc5afd9d70")
-		(property "Reference" "#PWR03"
-			(at 111.76 54.61 0)
-			(hide yes)
+		(uuid "4933f8b6-e30c-46a6-b050-1d15736fbafd")
+		(property "Reference" "SW26"
+			(at 264.16 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2842,8 +5499,8 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
-			(at 111.76 45.72 0)
+		(property "Value" "PG1350"
+			(at 264.16 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2852,8 +5509,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 111.76 50.8 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 264.16 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2864,7 +5521,488 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 50.8 0)
+			(at 264.16 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 264.16 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "06c975a2-fa2c-4cbc-9607-2e0c96254d1e")
+		)
+		(pin "1"
+			(uuid "a4253cc1-867d-48e2-b3e6-3617faf3e7c1")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 246.38 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4bebd004-439a-4174-81ab-7db39efe58cc")
+		(property "Reference" "SW20"
+			(at 246.38 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 246.38 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 246.38 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 246.38 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a48b102f-9ae7-4851-ab64-d469935b8d85")
+		)
+		(pin "1"
+			(uuid "3be7bc27-7215-428e-b62e-fc7b4105824a")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e7c12ea-e32f-4084-a4e1-72e888aba86c")
+		(property "Reference" "#PWR02"
+			(at 35.56 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.56 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 35.56 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9e2255a-e544-4053-ab42-bb5a48f3b8f6")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 68.58 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4fa9a80a-f784-463e-b450-9033847361c9")
+		(property "Reference" "R3"
+			(at 66.04 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 66.04 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 70.358 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 68.58 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d35ac450-841f-4192-9603-b4dd851b55cf")
+		)
+		(pin "1"
+			(uuid "f1b761dd-91a9-46b4-909f-70778de43234")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 246.38 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5863c0ac-526b-42ba-81e0-11352a9aa767")
+		(property "Reference" "SW19"
+			(at 246.38 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 246.38 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 246.38 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 246.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9312e9a6-fbea-4722-8e42-68c53c318d32")
+		)
+		(pin "1"
+			(uuid "e7e49999-037d-45e2-b26c-7496a1ed556d")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 264.16 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "587cf066-19c5-4c76-a5d9-1ae948742d66")
+		(property "Reference" "SW23"
+			(at 264.16 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 264.16 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 264.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 264.16 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c6f2c3e8-b1c1-4262-b623-0a153bc2fde9")
+		)
+		(pin "1"
+			(uuid "fa30263e-e11c-458f-8865-631f05daf9a8")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 35.56 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58f90111-67bd-45ae-aed1-cdfca360181c")
+		(property "Reference" "#PWR01"
+			(at 35.56 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 35.56 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2875,7 +6013,165 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 111.76 50.8 0)
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ef304e2-d40e-4866-ad71-52fd24b6c228")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 193.04 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5dbf936b-3b13-44a4-9e28-227828ea3170")
+		(property "Reference" "SW9"
+			(at 193.04 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 193.04 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 193.04 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 193.04 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7d1414af-828f-4bb6-ae9a-e331c26fc53f")
+		)
+		(pin "1"
+			(uuid "83668e46-8444-4624-bbf5-16418faafc2d")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 118.11 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ed832ff-70b7-42f2-8d42-5ddc5afd9d70")
+		(property "Reference" "#PWR010"
+			(at 118.11 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 118.11 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 118.11 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,15 +6187,15 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR03")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom_Parts:SW_Push_MP")
-		(at 177.8 87.63 0)
+		(lib_id "Switch:SW_Push")
+		(at 210.82 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2908,9 +6204,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7dc5ce62-b920-4cb1-bf4a-e9327d9f0460")
-		(property "Reference" "SW1"
-			(at 177.8 80.01 0)
+		(uuid "63582838-5595-4287-aec7-ec507ab7c96f")
+		(property "Reference" "SW12"
+			(at 210.82 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2919,8 +6215,8 @@
 				)
 			)
 		)
-		(property "Value" "PG1316S"
-			(at 177.8 82.55 0)
+		(property "Value" "PG1350"
+			(at 210.82 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2929,8 +6225,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Custom_Parts:CPG1316S01D02_REVERSIBLE"
-			(at 177.8 82.55 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 210.82 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2941,7 +6237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 82.55 0)
+			(at 210.82 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2952,7 +6248,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 177.8 87.63 0)
+			(at 210.82 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2963,58 +6259,56 @@
 			)
 		)
 		(pin "2"
-			(uuid "7a064ace-2b48-4740-a3d9-05a0d01ace53")
-		)
-		(pin "MP"
-			(uuid "5668bdfc-46b5-437a-b7ed-66f1b4c8f2dd")
+			(uuid "72e63a29-eab2-4ec5-9554-ca7b24565551")
 		)
 		(pin "1"
-			(uuid "58e8d48e-1e39-4184-b0a3-10cb04f07f23")
+			(uuid "03fa8a11-df1b-4d9c-921d-3fd7d76124d9")
 		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "SW1")
+					(reference "SW12")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 52.07 109.22 0)
+		(lib_id "Custom_Parts:STEMMA_QT")
+		(at 38.1 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7e4c6e59-7552-404c-96b9-32d8052b59b6")
-		(property "Reference" "#PWR05"
-			(at 52.07 115.57 0)
-			(hide yes)
+		(uuid "6711275a-efca-4a7e-a07c-50c13ae73d81")
+		(property "Reference" "J1"
+			(at 31.75 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "GND"
-			(at 52.07 114.3 0)
+		(property "Value" "STEMMA_QT"
+			(at 31.75 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 52.07 109.22 0)
+		(property "Footprint" "Custom_Parts:STEMMA_QT"
+			(at 38.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3025,7 +6319,413 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 109.22 0)
+			(at 38.1 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "STEMMA QT"
+			(at 38.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "cbdea964-018f-4bf6-9c4e-de61039e7150")
+		)
+		(pin "3"
+			(uuid "749beade-dda8-4c1e-beff-3112f554c2ec")
+		)
+		(pin "1"
+			(uuid "3bdadce2-48a4-4948-8a83-e6479c6c45ce")
+		)
+		(pin "2"
+			(uuid "b6ee1ce0-fd5a-4155-a4b7-3e2db5f93f4a")
+		)
+		(pin "MP"
+			(uuid "eeba6115-3e35-4236-a660-d673dcb0eb64")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 264.16 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "686b410e-b0c1-4cca-98b3-6b5223113d61")
+		(property "Reference" "SW25"
+			(at 264.16 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 264.16 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 264.16 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 264.16 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9b5b0497-e74c-4904-9684-f74159fb3536")
+		)
+		(pin "1"
+			(uuid "c76f0fd8-c0fa-4331-9402-bab6759dd404")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 246.38 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "69569ef1-b363-4742-ac90-e9944b905500")
+		(property "Reference" "SW21"
+			(at 246.38 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 246.38 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 246.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 246.38 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cfe0ab22-6f36-4557-8be1-ddbbe91f7ea6")
+		)
+		(pin "1"
+			(uuid "b17d6c5d-f4fb-436c-8bca-925f15124401")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 69.85 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75eb6663-554c-49e3-b132-1f91bcf2380c")
+		(property "Reference" "#PWR011"
+			(at 69.85 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 69.85 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 69.85 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9990ec09-2b61-45e8-8040-98102b7caa73")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 52.07 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "790f2058-2b81-4591-b9c7-f56b16609f7d")
+		(property "Reference" "#PWR012"
+			(at 52.07 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 52.07 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 52.07 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07360f0f-06d6-40ab-97ca-8702e88d2e63")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 63.5 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e4c6e59-7552-404c-96b9-32d8052b59b6")
+		(property "Reference" "#PWR05"
+			(at 63.5 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 63.5 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3036,7 +6736,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 109.22 0)
+			(at 63.5 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3060,7 +6760,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 114.3 53.34 270)
+		(at 120.65 74.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3070,8 +6770,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a0da9a7-e29e-4464-8961-541d08f5c654")
-		(property "Reference" "#FLG01"
-			(at 116.205 53.34 0)
+		(property "Reference" "#FLG03"
+			(at 122.555 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3082,7 +6782,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 118.11 53.3399 90)
+			(at 124.46 74.9299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3093,7 +6793,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
-			(at 114.3 53.34 0)
+			(at 120.65 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3104,7 +6804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 53.34 0)
+			(at 120.65 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3115,7 +6815,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 114.3 53.34 0)
+			(at 120.65 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3131,7 +6831,7 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#FLG01")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -3139,7 +6839,7 @@
 	)
 	(symbol
 		(lib_id "Device:Battery_Cell")
-		(at 49.53 58.42 0)
+		(at 82.55 64.77 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3150,7 +6850,7 @@
 		(dnp no)
 		(uuid "8a5771ae-e50e-4f91-b502-9c05d7cf33d0")
 		(property "Reference" "BT1"
-			(at 45.72 55.3084 0)
+			(at 78.74 61.6584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3161,7 +6861,7 @@
 			)
 		)
 		(property "Value" "CR2032"
-			(at 45.72 57.8484 0)
+			(at 78.74 64.1984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3171,8 +6871,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Custom_Parts:CR2032-BS-6"
-			(at 49.53 56.896 90)
+		(property "Footprint" "Custom_Parts:CR2032-BS-6_REVERSIBLE"
+			(at 82.55 63.246 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3183,7 +6883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 56.896 90)
+			(at 82.55 63.246 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3194,7 +6894,7 @@
 			)
 		)
 		(property "Description" "Single-cell battery"
-			(at 49.53 58.42 0)
+			(at 82.55 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3205,7 +6905,7 @@
 			)
 		)
 		(property "Sim.Device" "V"
-			(at 49.53 58.42 0)
+			(at 82.55 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3216,7 +6916,7 @@
 			)
 		)
 		(property "Sim.Type" "DC"
-			(at 49.53 58.42 0)
+			(at 82.55 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3227,7 +6927,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=+ 2=-"
-			(at 49.53 58.42 0)
+			(at 82.55 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3253,8 +6953,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 106.68 55.88 0)
+		(lib_id "Device:R")
+		(at 53.34 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3263,30 +6963,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a6817941-0bcf-4607-83fa-b83caf442a03")
-		(property "Reference" "#PWR09"
-			(at 106.68 59.69 0)
-			(hide yes)
+		(uuid "a042f0db-5b3c-4ee2-82f2-4140d05f9029")
+		(property "Reference" "R2"
+			(at 55.88 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "VBUS"
-			(at 106.68 50.8 0)
+		(property "Value" "4.7K"
+			(at 55.88 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 106.68 55.88 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 51.562 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3297,7 +6998,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 55.88 0)
+			(at 53.34 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3307,8 +7008,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 106.68 55.88 0)
+		(property "Description" "Resistor"
+			(at 53.34 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3317,14 +7018,17 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "2"
+			(uuid "b8aa3372-bef6-4d02-814a-f1bb218e76a5")
 		)
 		(pin "1"
-			(uuid "db26c8bb-6dff-4e31-9518-cb4b01cfdead")
+			(uuid "c0d9f68c-a4a8-421c-b50c-048189e15673")
 		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR09")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -3332,7 +7036,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 67.31 114.3 0)
+		(at 193.04 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3341,9 +7045,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a7c24e1a-f23f-418a-b113-2e2919e85db4")
-		(property "Reference" "SW4"
-			(at 67.31 106.68 0)
+		(uuid "a121d4d6-0274-4fda-846c-093c66338db5")
+		(property "Reference" "SW8"
+			(at 193.04 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3352,8 +7056,8 @@
 				)
 			)
 		)
-		(property "Value" "PUSH"
-			(at 67.31 109.22 0)
+		(property "Value" "PG1350"
+			(at 193.04 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3362,8 +7066,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
-			(at 67.31 109.22 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 193.04 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3374,7 +7078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 109.22 0)
+			(at 193.04 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3385,7 +7089,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 67.31 114.3 0)
+			(at 193.04 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3395,11 +7099,251 @@
 				)
 			)
 		)
+		(pin "2"
+			(uuid "c0fdd1fb-83dc-47c4-9a76-8f1af49c3d12")
+		)
 		(pin "1"
-			(uuid "cc6531d6-e5f8-40ff-b5fd-5465c47dd632")
+			(uuid "4721152f-7329-4f70-bcd9-74c0d7c40115")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 210.82 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a880a686-1353-4540-950d-c1fabe17d301")
+		(property "Reference" "SW14"
+			(at 210.82 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 210.82 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 210.82 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 210.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "a2206bf3-15d7-4387-907a-3b1f322e36e5")
+			(uuid "99a08b79-14f7-477d-a53b-f3774e797e96")
+		)
+		(pin "1"
+			(uuid "fd71c30b-9d74-4711-9947-0ee036de36f6")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 210.82 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abc1b261-c2f5-4e64-8edc-4e8d796b2e52")
+		(property "Reference" "SW13"
+			(at 210.82 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 210.82 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 210.82 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 210.82 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "324efba7-2478-43ab-af8a-122e5bd3819b")
+		)
+		(pin "1"
+			(uuid "dfeb2563-d5f6-4a73-97ec-b001f2273114")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 175.26 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad0a8451-e7f8-440c-8276-056624508c79")
+		(property "Reference" "SW4"
+			(at 175.26 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 175.26 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 175.26 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 175.26 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "855d0dd5-7c3d-4e2b-a6f3-4aab6d790536")
+		)
+		(pin "1"
+			(uuid "7c122b76-3c56-4b97-ba94-656754b21bc8")
 		)
 		(instances
 			(project "NornSlim"
@@ -3411,8 +7355,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 52.07 88.9 0)
+		(lib_id "power:PWR_FLAG")
+		(at 110.49 59.69 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3421,9 +7365,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c8debf75-847e-4819-907f-8710371c9daa")
-		(property "Reference" "#PWR04"
-			(at 52.07 92.71 0)
+		(uuid "ad4d8c06-ada5-433c-9983-9493de42ca89")
+		(property "Reference" "#FLG02"
+			(at 112.395 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3433,18 +7377,19 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
-			(at 52.07 83.82 0)
+		(property "Value" "PWR_FLAG"
+			(at 114.3 59.6899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 52.07 88.9 0)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3455,7 +7400,484 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 88.9 0)
+			(at 110.49 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 110.49 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a999dd1-a19c-47db-80e2-cd01c61b9553")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b3fb743c-5d67-4a00-b3a5-f0b40382b2fb")
+		(property "Reference" "#PWR07"
+			(at 208.28 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85bb466e-c21b-44b7-8db9-9aabfc4f0f59")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 175.26 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b50346ab-7a0a-4443-9227-31aaf3e24e25")
+		(property "Reference" "SW6"
+			(at 175.26 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 175.26 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 175.26 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 175.26 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0fb60e49-5e25-49ca-8cff-c3d251652687")
+		)
+		(pin "1"
+			(uuid "41424496-60ee-487c-9ff2-71bafbb0e356")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 80.01 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b924253c-c408-4675-951b-0292cc229ff3")
+		(property "Reference" "#FLG01"
+			(at 78.105 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 76.2 69.8499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f583b1f6-28fb-4d1e-83b6-9e68ad7ce5a6")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 246.38 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd18277e-61f1-489b-bd15-efe6a0f411f7")
+		(property "Reference" "SW22"
+			(at 246.38 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 246.38 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 246.38 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 246.38 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7bbe5d36-2b52-4e7c-8be2-b2a4d996dd91")
+		)
+		(pin "1"
+			(uuid "b63db1f1-80e9-4804-82b9-1631fe49efc1")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c6862342-6787-4447-9a66-419ce24ec962")
+		(property "Reference" "R1"
+			(at 48.26 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 48.26 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 52.578 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8cb0faad-387e-4893-910e-33a2fb5780b0")
+		)
+		(pin "1"
+			(uuid "9be0bd4b-2204-4759-989b-bbb7c72e0e37")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 63.5 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8debf75-847e-4819-907f-8710371c9daa")
+		(property "Reference" "#PWR04"
+			(at 63.5 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 63.5 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3466,7 +7888,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 52.07 88.9 0)
+			(at 63.5 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3489,8 +7911,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 49.53 63.5 0)
+		(lib_id "Switch:SW_Push")
+		(at 264.16 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3499,10 +7921,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dab6ccc7-b167-400e-9633-9eef108d7b44")
-		(property "Reference" "#PWR07"
-			(at 49.53 69.85 0)
-			(hide yes)
+		(uuid "d511c422-c3c8-4d8b-a8fc-0886b5e330a8")
+		(property "Reference" "SW24"
+			(at 264.16 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3511,8 +7932,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 49.53 68.58 0)
+		(property "Value" "PG1350"
+			(at 264.16 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3521,8 +7942,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 49.53 63.5 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 264.16 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3533,7 +7954,168 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 63.5 0)
+			(at 264.16 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 264.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d509dc83-0ff2-46a8-aaa5-7a761facec06")
+		)
+		(pin "1"
+			(uuid "9b5435e5-a6e9-420e-b939-95e4a9d0bdd1")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 193.04 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d65c1fe0-34c8-40ac-8493-2ff2ee70109e")
+		(property "Reference" "SW7"
+			(at 193.04 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 193.04 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 193.04 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 193.04 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "236f4f2d-47f8-422c-9fca-71e8cc1f434d")
+		)
+		(pin "1"
+			(uuid "65616289-0bfc-482f-b44d-ba81614c8cc4")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 82.55 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dab6ccc7-b167-400e-9633-9eef108d7b44")
+		(property "Reference" "#PWR03"
+			(at 82.55 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 82.55 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3544,7 +8126,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 63.5 0)
+			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3560,7 +8142,7 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR07")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -3568,7 +8150,7 @@
 	)
 	(symbol
 		(lib_id "Custom_Parts:XIAO-NRF52840-SMD")
-		(at 106.68 86.36 0)
+		(at 113.03 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3578,8 +8160,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc15673c-ca51-45bd-8d88-3ef3f4947384")
-		(property "Reference" "U2"
-			(at 113.9033 55.88 0)
+		(property "Reference" "U1"
+			(at 120.2533 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3590,7 +8172,7 @@
 			)
 		)
 		(property "Value" "XIAO-NRF52840"
-			(at 113.9033 58.42 0)
+			(at 120.2533 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3601,8 +8183,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Custom_Parts:XIAO-NRF52840-SMD-EDGE"
-			(at 106.68 74.93 0)
+		(property "Footprint" "Custom_Parts:XIAO-NRF52840-SMD"
+			(at 113.03 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3613,7 +8195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 74.93 0)
+			(at 113.03 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3624,7 +8206,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 74.93 0)
+			(at 113.03 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3703,7 +8285,7 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -3711,7 +8293,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 101.6 50.8 0)
+		(at 107.95 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3722,7 +8304,7 @@
 		(fields_autoplaced yes)
 		(uuid "df2e06ff-b5c7-4065-97bc-f4a34f6541b9")
 		(property "Reference" "#PWR08"
-			(at 101.6 54.61 0)
+			(at 107.95 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3733,7 +8315,7 @@
 			)
 		)
 		(property "Value" "VBAT"
-			(at 101.6 45.72 0)
+			(at 107.95 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3743,7 +8325,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 50.8 0)
+			(at 107.95 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3754,7 +8336,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 50.8 0)
+			(at 107.95 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3765,7 +8347,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 101.6 50.8 0)
+			(at 107.95 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3789,7 +8371,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 156.21 87.63 0)
+		(at 228.6 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3798,9 +8380,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e6d328ad-e140-4f0a-acb2-8bffa854c6f5")
-		(property "Reference" "SW2"
-			(at 156.21 80.01 0)
+		(uuid "e251c9a5-d05c-491c-83e7-338f594b5561")
+		(property "Reference" "SW17"
+			(at 228.6 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3810,7 +8392,7 @@
 			)
 		)
 		(property "Value" "PG1350"
-			(at 156.21 82.55 0)
+			(at 228.6 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3819,8 +8401,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Custom_Parts:PG1350_1.00u_PCB_REVERSIBLE"
-			(at 156.21 82.55 0)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 228.6 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3831,7 +8413,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 82.55 0)
+			(at 228.6 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3842,7 +8424,247 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 156.21 87.63 0)
+			(at 228.6 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "beb95e31-189c-4bdd-a9f9-4c951388f14c")
+		)
+		(pin "1"
+			(uuid "1536a606-bb8e-4f1f-ac59-ea1786f257ae")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 210.82 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2e2db16-c520-4d19-b13b-2aba34cb707b")
+		(property "Reference" "SW11"
+			(at 210.82 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 210.82 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 210.82 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 210.82 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6b4deb50-9a0c-49a6-92db-6df22d67dea6")
+		)
+		(pin "1"
+			(uuid "d81bb525-d3d3-4990-8629-210d7a362253")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 193.04 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e6a67ffd-9c34-4f66-9b11-de1b53e2c784")
+		(property "Reference" "SW10"
+			(at 193.04 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 193.04 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 193.04 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 193.04 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0b98377f-2e3d-431d-bbc4-3f7b64b5202c")
+		)
+		(pin "1"
+			(uuid "f37c13d7-228d-4a4b-b80f-f965bd7f2881")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 175.26 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e6d328ad-e140-4f0a-acb2-8bffa854c6f5")
+		(property "Reference" "SW3"
+			(at 175.26 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 175.26 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 175.26 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 175.26 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3861,48 +8683,48 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "SW2")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Custom_Parts:JTAG_SWD_1X05_1.27MM_COMBO")
-		(at 54.61 99.06 0)
+		(lib_id "Device:R")
+		(at 71.12 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f2ac0116-f035-4c42-974b-6fd6b7ddbcfd")
-		(property "Reference" "J1"
-			(at 48.26 97.7899 0)
+		(uuid "edbc604a-2bd0-4c61-b7ae-aeabae5fb32f")
+		(property "Reference" "R4"
+			(at 73.66 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "JTAG"
-			(at 48.26 100.3299 0)
+		(property "Value" "4.7K"
+			(at 73.66 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Custom_Parts:JTAG_SWD_1X05_1.27MM_COMBO"
-			(at 54.61 116.84 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 69.342 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3913,7 +8735,89 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 114.3 0)
+			(at 71.12 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 71.12 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "76ddf850-70c8-4922-b291-bda4ea1224e8")
+		)
+		(pin "1"
+			(uuid "b0690271-6623-4190-92f3-12b4d62a2c6b")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom_Parts:JTAG_SWD_1X05_1.27MM_COMBO")
+		(at 66.04 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2ac0116-f035-4c42-974b-6fd6b7ddbcfd")
+		(property "Reference" "J2"
+			(at 59.69 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "JTAG"
+			(at 59.69 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Custom_Parts:JTAG_SWD_1X05_1.27MM_COMBO"
+			(at 66.04 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +8828,7 @@
 			)
 		)
 		(property "Description" "Custom JTAG connector based on 1x05 pad footprint"
-			(at 54.61 99.06 0)
+			(at 66.04 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3952,7 +8856,87 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "J1")
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 228.6 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9b2d9d4-404c-4e52-95ff-9433bd188d8c")
+		(property "Reference" "SW16"
+			(at 228.6 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PG1350"
+			(at 228.6 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom_Parts:PG1350_1.00u_THT_REVERSIBLE"
+			(at 228.6 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 228.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4bf8196c-9428-4904-a87d-54c911355a78")
+		)
+		(pin "1"
+			(uuid "f3a07620-9abb-4dee-979d-89c91fded551")
+		)
+		(instances
+			(project "NornSlim"
+				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
+					(reference "SW16")
 					(unit 1)
 				)
 			)
