@@ -5683,7 +5683,7 @@
 		(uuid "138cc8b1-c47c-4c2e-bdae-7ea3b736c116")
 	)
 	(label "COL6"
-		(at 138.43 106.68 0)
+		(at 138.43 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5703,12 +5703,12 @@
 		(uuid "243cbe10-9d7e-4026-b37c-dd6e4d4d2053")
 	)
 	(label "COL3"
-		(at 82.55 111.76 180)
+		(at 138.43 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "2bebe4bb-52d7-4302-b27c-4aabf5a78fda")
 	)
@@ -5723,12 +5723,12 @@
 		(uuid "36326956-421e-4cce-8223-8ecd08c5a6bc")
 	)
 	(label "ROW2"
-		(at 138.43 101.6 0)
+		(at 82.55 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "3792d80e-2984-47b1-aa35-0979d03e07dc")
 	)
@@ -5873,12 +5873,12 @@
 		(uuid "6bedf3e5-9188-4330-80f9-392275aa4101")
 	)
 	(label "ROW3"
-		(at 138.43 104.14 0)
+		(at 82.55 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "71e49a8c-586e-4c84-affa-ed75d58a6a3d")
 	)
@@ -5903,7 +5903,7 @@
 		(uuid "7a5a86e9-c93f-4d8d-ad55-6ceee9796636")
 	)
 	(label "ROW1"
-		(at 138.43 99.06 0)
+		(at 138.43 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5943,12 +5943,12 @@
 		(uuid "88872e6c-8158-4a30-8b05-9538e1b76878")
 	)
 	(label "COL5"
-		(at 82.55 116.84 180)
+		(at 138.43 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "95b591f1-917e-4c78-85b7-b8bb43bf89ea")
 	)
