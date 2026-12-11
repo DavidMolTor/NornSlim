@@ -5772,7 +5772,7 @@
 		(uuid "ff3fe7b4-9731-4b96-8e85-39d8bff8c136")
 	)
 	(label "5W1"
-		(at 201.93 137.16 0)
+		(at 201.93 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5862,7 +5862,7 @@
 		(uuid "37d85ad6-254b-4b13-91a3-139ad85db472")
 	)
 	(label "5W4"
-		(at 201.93 144.78 0)
+		(at 201.93 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5892,7 +5892,7 @@
 		(uuid "38d7fa4b-eebc-4d61-a28e-14bfa15e4fe1")
 	)
 	(label "5W4"
-		(at 255.27 147.32 0)
+		(at 255.27 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6032,7 +6032,7 @@
 		(uuid "7b00d9b2-ec78-449d-9621-a7be9a574e34")
 	)
 	(label "5W1"
-		(at 255.27 139.7 0)
+		(at 255.27 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6042,7 +6042,7 @@
 		(uuid "8408e08d-30c6-4bab-99c4-eb18faa5cd62")
 	)
 	(label "5W2"
-		(at 201.93 139.7 0)
+		(at 201.93 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6332,7 +6332,7 @@
 		(uuid "f32e3ab4-af80-49e5-973d-e14346858c1a")
 	)
 	(label "5W2"
-		(at 255.27 137.16 0)
+		(at 255.27 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
