@@ -972,6 +972,191 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Custom_Parts:SW_Push_NC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push_NC"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_NC_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SW_Push_NC_1_1"
+				(pin no_connect line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Custom_Parts:XIAO-NRF52840-REVERSIBLE"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2383,170 +2568,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -3344,8 +3365,8 @@
 		(uuid "fad6b87d-1ac8-4fa1-934e-ad257910b3fb")
 	)
 	(no_connect
-		(at 95.25 31.75)
-		(uuid "6eae56b4-62fd-4410-bae8-57c124760593")
+		(at 85.09 34.29)
+		(uuid "deaeb359-030f-4e0c-95f0-ffc63075725f")
 	)
 	(no_connect
 		(at 110.49 60.96)
@@ -5782,7 +5803,7 @@
 		(uuid "06ea7e50-e274-4028-b336-32dedd48b093")
 	)
 	(label "COL6"
-		(at 82.55 80.01 180)
+		(at 82.55 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5882,7 +5903,7 @@
 		(uuid "3873fa76-3787-405b-bd10-d7d46a44fec7")
 	)
 	(label "ROW1"
-		(at 82.55 82.55 180)
+		(at 82.55 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5942,7 +5963,7 @@
 		(uuid "50f885c5-88fc-4740-8cec-98b2b5b67350")
 	)
 	(label "COL5"
-		(at 82.55 85.09 180)
+		(at 82.55 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6122,12 +6143,12 @@
 		(uuid "a1bd9dc4-644d-4203-aeb0-5f12f7f557c0")
 	)
 	(label "ROW4"
-		(at 82.55 74.93 180)
+		(at 138.43 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a25adbc8-6333-4ce5-a787-c39cb05c128e")
 	)
@@ -6162,7 +6183,7 @@
 		(uuid "aea3e73c-811e-4b25-8a4e-c14832756131")
 	)
 	(label "ROW5"
-		(at 138.43 72.39 0)
+		(at 138.43 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6192,7 +6213,7 @@
 		(uuid "b64e6776-225c-485f-972b-a650175909a7")
 	)
 	(label "COL3"
-		(at 82.55 77.47 180)
+		(at 82.55 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6202,7 +6223,7 @@
 		(uuid "b792bb4a-8703-4b0f-be41-13a78c32ea5e")
 	)
 	(label "COL4"
-		(at 138.43 100.33 0)
+		(at 138.43 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6282,7 +6303,7 @@
 		(uuid "d4187f75-a788-4c2a-a172-ba7cccd60f5b")
 	)
 	(label "ROW3"
-		(at 138.43 69.85 0)
+		(at 138.43 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6302,12 +6323,12 @@
 		(uuid "ec91404f-4fb3-4c19-8bc8-9227119e1ef5")
 	)
 	(label "ROW2"
-		(at 138.43 102.87 0)
+		(at 82.55 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ee917f4c-fcd9-475b-85e1-b693f49a7e48")
 	)
@@ -6438,7 +6459,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 177.8 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -6507,6 +6528,9 @@
 		)
 		(pin "1"
 			(uuid "80f23bc9-2292-4c59-ae72-f197eca39c2e")
+		)
+		(pin "NC"
+			(uuid "d6b9d2bb-3236-4e04-b38e-94d17cac2818")
 		)
 		(instances
 			(project "NornSlim"
@@ -6672,7 +6696,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 177.8 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -6741,6 +6765,9 @@
 		)
 		(pin "1"
 			(uuid "fb51faaa-4794-48fa-9d11-9449dbadae69")
+		)
+		(pin "NC"
+			(uuid "eb7239f8-31d5-46b3-9ac7-0d99e105c706")
 		)
 		(instances
 			(project "NornSlim"
@@ -6912,7 +6939,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 231.14 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -6981,6 +7008,9 @@
 		)
 		(pin "1"
 			(uuid "04f9229e-0a77-4300-900c-b1d44871beb8")
+		)
+		(pin "NC"
+			(uuid "c5db3f87-c4f6-4078-b590-b2cbec87b768")
 		)
 		(instances
 			(project "NornSlim"
@@ -7473,7 +7503,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 213.36 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -7543,6 +7573,9 @@
 		(pin "1"
 			(uuid "a4253cc1-867d-48e2-b3e6-3617faf3e7c1")
 		)
+		(pin "NC"
+			(uuid "0af5dfd1-dca4-42e6-b7e0-3f9382e5ab33")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -7553,7 +7586,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 248.92 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -7622,6 +7655,9 @@
 		)
 		(pin "1"
 			(uuid "3be7bc27-7215-428e-b62e-fc7b4105824a")
+		)
+		(pin "NC"
+			(uuid "5f55b15b-27e5-48de-8144-76f270e94034")
 		)
 		(instances
 			(project "NornSlim"
@@ -7789,7 +7825,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 248.92 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -7859,6 +7895,9 @@
 		(pin "1"
 			(uuid "e7e49999-037d-45e2-b26c-7496a1ed556d")
 		)
+		(pin "NC"
+			(uuid "3136d536-b9b7-4d7b-a9ae-54855b42d173")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -7869,7 +7908,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 266.7 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -7938,6 +7977,9 @@
 		)
 		(pin "1"
 			(uuid "fa30263e-e11c-458f-8865-631f05daf9a8")
+		)
+		(pin "NC"
+			(uuid "26c11f4a-6491-466c-8468-d6c05d2c06ff")
 		)
 		(instances
 			(project "NornSlim"
@@ -8103,7 +8145,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 195.58 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -8173,6 +8215,9 @@
 		(pin "1"
 			(uuid "83668e46-8444-4624-bbf5-16418faafc2d")
 		)
+		(pin "NC"
+			(uuid "7a445af6-dc3d-4cd0-9ad0-ae9383ca200d")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -8194,7 +8239,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ed832ff-70b7-42f2-8d42-5ddc5afd9d70")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR011"
 			(at 115.57 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -8254,14 +8299,14 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR012")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 213.36 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -8330,6 +8375,9 @@
 		)
 		(pin "1"
 			(uuid "03fa8a11-df1b-4d9c-921d-3fd7d76124d9")
+		)
+		(pin "NC"
+			(uuid "be25be4d-e87d-4d07-90b8-8f34f07eee96")
 		)
 		(instances
 			(project "NornSlim"
@@ -8432,7 +8480,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 266.7 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -8502,6 +8550,9 @@
 		(pin "1"
 			(uuid "c76f0fd8-c0fa-4331-9402-bab6759dd404")
 		)
+		(pin "NC"
+			(uuid "54c8c695-262a-4a95-a4b3-0cdb76c63f72")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -8512,7 +8563,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 248.92 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -8581,6 +8632,9 @@
 		)
 		(pin "1"
 			(uuid "b17d6c5d-f4fb-436c-8bca-925f15124401")
+		)
+		(pin "NC"
+			(uuid "3ce05b9f-49a6-41a4-b0c3-a40a7f01e7a8")
 		)
 		(instances
 			(project "NornSlim"
@@ -8887,7 +8941,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a0da9a7-e29e-4464-8961-541d08f5c654")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG03"
 			(at 120.015 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8948,7 +9002,7 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#FLG04")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -9489,7 +9543,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 195.58 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -9559,6 +9613,9 @@
 		(pin "1"
 			(uuid "4721152f-7329-4f70-bcd9-74c0d7c40115")
 		)
+		(pin "NC"
+			(uuid "0ba216b0-4e3b-4fc5-9fa7-a4661b93baff")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -9569,7 +9626,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 213.36 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -9639,6 +9696,9 @@
 		(pin "1"
 			(uuid "dfeb2563-d5f6-4a73-97ec-b001f2273114")
 		)
+		(pin "NC"
+			(uuid "15f5e9b7-1b1e-401c-91f9-d64083157f5f")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -9649,7 +9709,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 177.8 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -9718,6 +9778,9 @@
 		)
 		(pin "1"
 			(uuid "7c122b76-3c56-4b97-ba94-656754b21bc8")
+		)
+		(pin "NC"
+			(uuid "aa2de333-163b-4bf8-8174-c91e6c6a0a10")
 		)
 		(instances
 			(project "NornSlim"
@@ -9819,7 +9882,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3fb743c-5d67-4a00-b3a5-f0b40382b2fb")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR012"
 			(at 181.61 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9879,7 +9942,7 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR013")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9897,7 +9960,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7596c77-a1df-4ed9-9692-360079806c74")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 110.49 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -9957,7 +10020,7 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -10043,7 +10106,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 195.58 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -10113,6 +10176,9 @@
 		(pin "1"
 			(uuid "b63db1f1-80e9-4804-82b9-1631fe49efc1")
 		)
+		(pin "NC"
+			(uuid "f9b4b076-0e09-4321-96d0-dfd6d90d26a7")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -10134,7 +10200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf5cbdfa-b2c2-4239-829b-ebd205d9e78a")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR013"
 			(at 234.95 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10194,7 +10260,7 @@
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
-					(reference "#PWR014")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -10391,7 +10457,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 266.7 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -10461,6 +10527,9 @@
 		(pin "1"
 			(uuid "9b5435e5-a6e9-420e-b939-95e4a9d0bdd1")
 		)
+		(pin "NC"
+			(uuid "d7239a89-9efc-4ab8-b722-192fbd0bcfd7")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -10471,7 +10540,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 195.58 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -10540,6 +10609,9 @@
 		)
 		(pin "1"
 			(uuid "65616289-0bfc-482f-b44d-ba81614c8cc4")
+		)
+		(pin "NC"
+			(uuid "97f6c258-a12b-4db0-ac01-5b40fa3e521c")
 		)
 		(instances
 			(project "NornSlim"
@@ -10789,7 +10861,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 231.14 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -10859,6 +10931,9 @@
 		(pin "1"
 			(uuid "1536a606-bb8e-4f1f-ac59-ea1786f257ae")
 		)
+		(pin "NC"
+			(uuid "63a9e01e-4c7b-4dc0-816c-e41f41981497")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -10869,7 +10944,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 213.36 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -10939,6 +11014,9 @@
 		(pin "1"
 			(uuid "d81bb525-d3d3-4990-8629-210d7a362253")
 		)
+		(pin "NC"
+			(uuid "352e3897-e561-4933-b00b-e695c707eaf8")
+		)
 		(instances
 			(project "NornSlim"
 				(path "/9d7df1d7-fe6e-41d7-bc6c-ba7468ae4d5f"
@@ -10949,7 +11027,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 177.8 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -11018,6 +11096,9 @@
 		)
 		(pin "1"
 			(uuid "d655623d-7ed8-4bcd-a0b4-3c473d71384b")
+		)
+		(pin "NC"
+			(uuid "b56cbc87-252c-4c3c-a144-6c02f1f75e64")
 		)
 		(instances
 			(project "NornSlim"
@@ -11132,7 +11213,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "Custom_Parts:SW_Push_NC")
 		(at 231.14 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -11201,6 +11282,9 @@
 		)
 		(pin "1"
 			(uuid "f3a07620-9abb-4dee-979d-89c91fded551")
+		)
+		(pin "NC"
+			(uuid "1192574c-11d4-4691-afdd-befc44b6dae2")
 		)
 		(instances
 			(project "NornSlim"
