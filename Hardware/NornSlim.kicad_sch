@@ -8953,7 +8953,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CR2032"
+		(property "Value" "LIR2450"
 			(at 73.66 46.4184 0)
 			(show_name no)
 			(do_not_autoplace no)
